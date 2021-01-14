@@ -1,1 +1,1 @@
-Welcome to the TeamDataScDatenmanagementUndArchivierung wiki!
+Hier kommt der Plan
