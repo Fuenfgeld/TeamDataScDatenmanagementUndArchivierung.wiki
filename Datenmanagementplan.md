@@ -29,9 +29,22 @@
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea.wiki.git) |
 ### 3.2. Datenspeicherung- und Datenzugriff
+* Wo bewahrst du die Daten auf? 
+* Datensicherheit? 
+* Back-Up 
+
+* Wer hat wann Zugang zu den Daten 
+
+* FAIR Kriterien 
+* Findable 
+* Accessible 
+* Interoperable – Format abgespeichert, die jede andere Software benutzen kann 
+* Re-Usable 
+
 ### 3.3. Datendokumentation und Metadaten erstellen 
-| Quellsysteme | Link |
-| ----- | --- |
-| SQLite | |
-| Jupyter Notebook | | 
+| Quellsystem | Beschreibung | Link |
+| ----- | --- | --- |
+| SQLite || |
+| Jupyter Notebook || | 
+| GitHub |  ||
 ### 3.4. Data Sharing 
