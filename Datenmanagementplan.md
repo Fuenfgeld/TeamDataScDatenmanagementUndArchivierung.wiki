@@ -46,5 +46,5 @@
 | ----- | --- | --- |
 | SQLite || |
 | Jupyter Notebook || | 
-| GitHub |  ||
+| GitHub | Repositorium | https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung |
 ### 3.4. Data Sharing 
