@@ -42,9 +42,11 @@
 * Re-Usable 
 
 ### 3.3. Datendokumentation und Metadaten erstellen 
-| Quellsystem | Beschreibung | Link |
-| ----- | --- | --- |
-| SQLite || |
-| Jupyter Notebook || | 
-| GitHub | Repositorium | https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung |
+GitHub Repositorium "PREDICT-COVID19": https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung
+| Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Version | Link
+| ----- | --- | --- | ---| --- | --- | --- | 
+| GitHub | Datenbankbeschreibung | projekt_covid_allergy.png | .png | ||[[1]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
+| Jupyter-Notebook | Quellcode  | ProjektCovid19Allergy.ipynb | .ipynb | ||[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/ProjektCovid19Allergy.ipynb)
+| SQL Statement | Erstellung der Datenbank | covid19_allergy_schema.sql | .sql | || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql)
+| GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung.wiki.git)
 ### 3.4. Data Sharing 
