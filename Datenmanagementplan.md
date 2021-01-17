@@ -12,7 +12,7 @@
 | Studienleiter (PI) | NA |
 | Zuständige Ethikkommission | NA |
 | Relevante Policies | NA |
-| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Keine Publikation geplant |
+| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant |
 | Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) ||
 | Datum der Erstellung/Änderung DMP, Version  | 17-01-2021, Version 1.0 |
 
