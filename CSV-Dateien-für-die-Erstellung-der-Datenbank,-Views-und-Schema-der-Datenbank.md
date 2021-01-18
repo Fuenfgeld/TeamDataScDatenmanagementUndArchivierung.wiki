@@ -1,4 +1,4 @@
-# CSV Dateien zum Erstellun der Datenbank und Views
+# CSV Dateien zum Erstellun der Datenbank
 
 # CSV/Tabellen
 
