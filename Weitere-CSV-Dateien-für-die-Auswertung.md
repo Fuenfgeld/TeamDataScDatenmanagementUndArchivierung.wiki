@@ -34,5 +34,5 @@ Information der CSV.
 |  Spalten Name | Data Type | Beschreibung |
 |-------------|-----------|-------------|
 | DESCRIPTION | String | Beschreibung der Analyse. |
-| C_PATIENTS_ALLE/C_PATIENTS_COV| Integer | Menge an analysierten Patienten durch die Analyse. |
+| C_PATIENTS_ALLE/C_PATIENTS_COV| Integer | Menge an analysierten Patienten. |
 
