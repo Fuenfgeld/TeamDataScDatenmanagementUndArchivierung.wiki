@@ -49,6 +49,6 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | Jupyter-Notebook | Quellcode  | ProjektCovid19Allergy.ipynb | .ipynb | ||[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/ProjektCovid19Allergy.ipynb) |
 | SQL Statement | Erstellung der Datenbank | covid19_allergy_schema.sql | .sql | || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
 | SQL Statement (SQLite) | Export von Select-Statement in CSV-Dateien für Analyse | export_to_csv.sql | .sql | 18.01.2021 || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/export_to_csv.sql) |
-| GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung.wiki.git)
+| GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
 
 ### 3.4. Data Sharing 
