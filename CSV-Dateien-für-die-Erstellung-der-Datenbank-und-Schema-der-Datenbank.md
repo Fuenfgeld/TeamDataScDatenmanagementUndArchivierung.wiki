@@ -100,12 +100,43 @@ Die Datenbank hat auch 4 Views für weiteren Analysen.
 | Patient_cov | UUID | PatientId |
 | AGE | Integer | Berechnete Alter der Patient an der erste Aufnahme|
 
+
 # Allergy Patienten und Alter
 ## v_age_alle
 | Spalten Name | Data Type | Beschreibung |
 |-------------|-----------|-----------|
-| Patient_alle | UUID | PatientId |
+| Patient_allergy | UUID | PatientId |
 | AGE | Integer | Berechnete Alter der Patient an der erste Aufnahme|
+
+# Alle Patienten zusammen
+## v_patients
+| Spalten Name | Data Type | Beschreibung |
+|-------------|-----------|-----------|
+| PATIENT_Id | UUID | Primary Key. Unique Identifier der Patient. |
+| BirthDate | Date (`YYYY-MM-DD`) | Geburtsdatum. |
+| DeathDate | Date (`YYYY-MM-DD`) | Todesdatum. |
+| Marital | String |Familienstand. `M` ist verheiratet, `S` für Single. |
+| Race | String | Hautfarbe. |
+| Ethnicity | String | Ethnizität. |
+| Gender | String | Geschlecht. `M` für mänlich, `F` weiblich. |
+| CITY | String | Stadt. |
+| AGE | Integer | Berechnete Alter. |
+| file | String | Ursprung der Patient: `covid-19` oder `allergy` |
+
+# Alle Fälle zusammen
+## v_encounters
+| Spalten Name | Data Type | Beschreibung |
+|-------------|-----------|-----------|
+| INCOUNTER_Id | UUID | Primary Key. Unique Identifier der Fall. |
+| START | Date (`YYYY-MM-DD`) | Aufnahmedatum. |
+| STOP | Date (`YYYY-MM-DD`) | Entlassungsdatum. |
+| PATIENT_Id | UUID | Primary Key. Unique Identifier der Patient. |
+| CODE| String | SNOMED-CT. |
+| DESCRIPTION | String | Beschreibung des Falls. |
+| BASE_ENCONTER_COST | Integer | Grundkosten des Falls, keine Kosten von Medikation, Impfungen, Prozedur, oder andere Dienste. |
+| TOTAL_CLAM_COST | Integer | Gesamtkosten. |
+| PAYER_COVERAGE | Integer | Menge an Kosten für den Zahler. |
+| file | String | Ursprung der Encounter: `covid-19` oder `allergy` |
 
 # Schema der Datenbank
 
