@@ -1,4 +1,4 @@
-Outline Predictionsmodell COVID-19
+Outline Predictionsmodell COVID-19 Steckbrief
 
 Vergleich: 
 Covid-19 positiven Patientien suchen als Studiengruppe (SARS-RNA detected)
