@@ -7,8 +7,9 @@
 | [`conditions.csv`](#conditions) | Patient Status oder Diagnose der COVID-19/Allergy Patienten. |
 | [`observations.csv`](#observations) | Analyse mit vital Parameter und Labor Ergebnisse der COVID-19/Allergy Patienten. |
 | [`patients.csv`](#patients) | Demographische Daten der COVID-19/Allergy Patienten. |
+| [`procedures.csv`](#procedures) | Prozeduren und Operationen Daten der COVID-19/Allergy Patienten. |
 
-Information der CSV-Tabelle.
+Information der CSV-Dateien.
 
 # Conditions
 ## COVID-19 und Allergy
