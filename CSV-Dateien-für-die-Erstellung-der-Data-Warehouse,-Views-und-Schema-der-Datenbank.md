@@ -4,14 +4,9 @@
 
 | Datei| Beschreibung |
 |------|-------------|
-| [`conditions_cov.csv`](#conditions) | Patient Status oder Diagnose der COVID-19 Patienten. |
-| [`conditions_alle.csv`](#conditions) | Patient Status oder Diagnose der Allergy Patienten. |
-| [`encounters_cov.csv`](#encounters) | Fall Daten der COVID-19 Patienten. |
-| [`encounters_alle.csv`](#encounters) | Fall Daten der Allergy Patienten. |
-| [`observations_cov.csv`](#observations) | Analyse mit vital Parameter und Labor Ergebnisse der COVID-19 Patienten. |
-| [`observations_alle.csv`](#observations) | Analyse mit vital Parameter und Labor Ergebnisse der Allergy Patienten. |
-| [`patients_cov.csv`](#patients) | Demographische Daten der COVID-19 Patienten. |
-| [`patients_alle.csv`](#patients) | Demographische Daten der Allergy Patienten. |
+| [`conditions.csv`](#conditions) | Patient Status oder Diagnose der COVID-19/Allergy Patienten. |
+| [`observations.csv`](#observations) | Analyse mit vital Parameter und Labor Ergebnisse der COVID-19/Allergy Patienten. |
+| [`patients.csv`](#patients) | Demographische Daten der COVID-19/Allergy Patienten. |
 
 Information der CSV-Tabelle.
 
@@ -25,26 +20,6 @@ Information der CSV-Tabelle.
 | :old_key: | Encounter | UUID | `true` | Foreign key zu dem Encounter.  |
 | | Code | String | `true` | SNOMED-CT |
 | | Description | String | `true` | Beschreibung der Diagnose. |
-
-# Encounters
-## COVID-19 und Allergy
-| | Spalten Name | Data Type | Required? | Beschreibung |
-|-|-------------|-----------|-----------|-------------|
-| :key: | Id | UUID | `true` | Primary Key. Unique Identifier des Falls. |
-| | Start | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Anfang des Falls. |
-| | Stop | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `false` | Ende des Falls. |
-| :old_key: | Patient | UUID | `true` | Foreign key zu dem Patient. |
-| | Organization | UUID | `true` | Organization Id. |
-| | Provider | UUID | `true` | Provider Id. |
-| | Payer | UUID | `true` | Payer Id. |
-| | EncounterClass | String | `true` | Art des Falls: mögliche Werte( `ambulatory`, `emergency`, `inpatient`, `wellness`, oder `urgentcare` )|
-| | Code | String | `true` | SNOMED-CT |
-| | Description | String | `true` | Beschreibung des Falls. |
-| | Base_Encounter_Cost | Numeric | `true` | Grundkosten des Falls, **keine** Kosten von Medikation, Impfungen, Prozedur, oder andere Dienste. |
-| | Total_Claim_Cost | Numeric | `true` | Gesamtkosten. |
-| | Payer_Coverage | Numeric | `true` | Menge an Kosten für den Zahler. |
-| | ReasonCode | String | `false` | SNOMED-CT. |
-| | ReasonDescription | String | `false` | Beschreibung des Codes. |
 
 # Observations
 ## COVID-19 und Allergy
@@ -88,6 +63,18 @@ Information der CSV-Tabelle.
 | | Lon | Numeric | `false` | Längengrad der Adresse. |
 | | Healthcare_Expenses | `true` | Wieviel bezahlt den Patient. |
 | | Healthcare_Coverage | `true` | Wieviel bezahlt die Krankenkasse. |
+
+# Procedures
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Prozedur. |
+| :old_key: | Patient | UUID | `true` | Foreign key zu dem Patient. |
+| :old_key: | Encounter | UUID | `true` | Foreign key zu dem Encounter. |
+| | Code | String | `true` | SNOMED-CT |
+| | Description | String | `true` | Beschreibung der Prozedur. |
+| | Base_Cost | Numeric | `true` | Grundkosten. |
+| | ReasonCode | String | `false` | SNOMED-CT der Diagnose. |
+| | ReasonDescription | String | `false` | Beschreibung der Diagnose. |
 
 Die Datenbank hat auch 4 Views für weiteren Analysen.
 
