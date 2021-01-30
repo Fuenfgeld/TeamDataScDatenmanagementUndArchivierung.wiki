@@ -50,7 +50,7 @@ Dokumentation der ETL Strecke
 
 Tabellen name (Stern Schemas)
 
-| Spalten Name	| Typ | Beschreibung | QuellDatenbank | Quelltabelle | QuellSpalte | 
+| Spalten Name	| Typ | Beschreibung | QuellDatenbank | Quelltabelle | QuellSpalte |  --- | 
 | Diagnose Code	| String | Snomed | Diagnose Code | SourceDB | Procedures | Code | 
 | ----- | --- | --- | ---| --- | --- | --- | 
 
