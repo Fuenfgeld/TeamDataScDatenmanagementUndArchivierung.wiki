@@ -9,8 +9,8 @@
 | | DEATHYEAR | INTEGER | `false` | Todesjahr. |
 | | LAT | Numeric | `false` | Breite der Adresse. |
 | | LON | Numeric | `false` | Längengrad der Adresse. |
-| | Healthcare_Expenses | `false` | Wieviel bezahlt den Patient. |
-| | Healthcare_Coverage | `false` | Wieviel bezahlt die Krankenkasse. |
+| | Healthcare_Expenses | Numeric|`false` | Wieviel bezahlt den Patient. |
+| | Healthcare_Coverage |Numeric |`false` | Wieviel bezahlt die Krankenkasse. |
 
 
 ## Fakten Tabellen
