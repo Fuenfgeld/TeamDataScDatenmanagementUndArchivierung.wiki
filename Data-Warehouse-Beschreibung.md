@@ -1,6 +1,17 @@
 # Tabellen in Data Warehouse
 
 ## Dimention Tabellen
+### dimPatient
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | Id | VARCHAR | `true` | Primary Key. `md5-hash` |
+| | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
+| | DEATHYEAR | INTEGER | `false` | Todesjahr. |
+| | LAT | Numeric | `false` | Breite der Adresse. |
+| | LON | Numeric | `false` | Längengrad der Adresse. |
+| | Healthcare_Expenses | `false` | Wieviel bezahlt den Patient. |
+| | Healthcare_Coverage | `false` | Wieviel bezahlt die Krankenkasse. |
+
 
 ## Fakten Tabellen
 Information der CSV-Dateien.
@@ -120,6 +131,6 @@ Die Datenbank hat auch 4 Views für weiteren Analysen.
 | PAYER_COVERAGE | Integer | Menge an Kosten für den Zahler. |
 | file | String | Ursprung der Encounter: `covid-19` oder `allergy` |
 
-# Schema der Datenbank
+# Stern Schema der Data Warehouse
 
 ![projekt_covid_allergy_schema](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
