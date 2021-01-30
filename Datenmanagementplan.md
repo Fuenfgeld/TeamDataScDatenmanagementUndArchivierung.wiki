@@ -46,7 +46,8 @@ https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-D
 * Interoperable – Format abgespeichert, die jede andere Software benutzen kann 
 * Re-Usable 
 
-In 3.2 Könnt ihr eure ETL Strecke dokumentieren. Das fehlt im Moment noch
+Dokumentation der ETL Strecke
+
 Tabellen name (Stern Schemas)
 Spalten Name	Typ	Beschreibung	QuellDatenbank	Quelltabelle	QuellSpalte
 Diagnose Code	String	Snomed Diagnose Code	SourceDB	Procedures	Code
