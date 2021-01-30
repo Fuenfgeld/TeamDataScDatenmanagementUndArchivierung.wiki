@@ -28,6 +28,11 @@
 |  |  |
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea.wiki.git) |
+
+Hierzu sei auf diese Seite verwiesen: 
+https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank,-Views-und-Schema-der-Datenbank
+
+
 ### 3.2. Datenspeicherung- und Datenzugriff
 * Wo bewahrst du die Daten auf? 
 * Datensicherheit? 
@@ -40,6 +45,12 @@
 * Accessible 
 * Interoperable – Format abgespeichert, die jede andere Software benutzen kann 
 * Re-Usable 
+
+In 3.2 Könnt ihr eure ETL Strecke dokumentieren. Das fehlt im Moment noch
+Tabellen name (Stern Schemas)
+Spalten Name	Typ	Beschreibung	QuellDatenbank	Quelltabelle	QuellSpalte
+Diagnose Code	String	Snomed Diagnose Code	SourceDB	Procedures	Code
+Hier könnt ihr dann auch die ETL Colab books verlinken.
 
 ### 3.3. Datendokumentation und Metadaten erstellen 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
