@@ -49,8 +49,10 @@ https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-D
 Dokumentation der ETL Strecke
 
 Tabellen name (Stern Schemas)
+
 | Spalten Name	| Typ | Beschreibung | QuellDatenbank | Quelltabelle | QuellSpalte | 
 | Diagnose Code	| String | Snomed | Diagnose Code | SourceDB | Procedures | Code | 
+| ----- | --- | --- | ---| --- | --- | --- | 
 
 ### 3.3. Datendokumentation und Metadaten erstellen 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
