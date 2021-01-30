@@ -1,6 +1,6 @@
-# CSV Dateien zum Erstellun der Datenbank
+# CSV Dateien zur Erstellun der Datenbank
 
-# CSV/Tabellen
+## CSV/Tabellen
 
 | Datei| Beschreibung |
 |------|-------------|
@@ -11,8 +11,8 @@
 
 Information der CSV-Dateien.
 
-# Conditions
-## COVID-19 und Allergy
+## Conditions
+### COVID-19 und Allergy
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Start | Date (`YYYY-MM-DD`) | `true` | Datum der Diagnose. |
@@ -22,8 +22,8 @@ Information der CSV-Dateien.
 | | Code | String | `true` | SNOMED-CT |
 | | Description | String | `true` | Beschreibung der Diagnose. |
 
-# Observations
-## COVID-19 und Allergy
+## Observations
+### COVID-19 und Allergy
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Analyse. |
@@ -35,8 +35,8 @@ Information der CSV-Dateien.
 | | Units | String | `false` | Einheiten. |
 | | Type | String | `true` | Datentyp von `Value`: `text` oder `numeric` |
 
-# Patients
-## COVID-19 und Allergy
+## Patients
+### COVID-19 und Allergy
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | :key: | Id | UUID | `true` | Primary Key. Unique Identifier der Patient. |
@@ -65,7 +65,8 @@ Information der CSV-Dateien.
 | | Healthcare_Expenses | `true` | Wieviel bezahlt den Patient. |
 | | Healthcare_Coverage | `true` | Wieviel bezahlt die Krankenkasse. |
 
-# Procedures
+## Procedures
+### COVID-19 und Allergy
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
 | | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Prozedur. |
