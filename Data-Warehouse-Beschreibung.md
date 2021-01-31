@@ -7,38 +7,116 @@
 | :key: | Id | VARCHAR | `true` | Primary Key. `md5-hash` |
 | | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
 | | DEATHYEAR | INTEGER | `false` | Todesjahr. |
-| | LAT | Numeric | `false` | Breite der Adresse. |
-| | LON | Numeric | `false` | Längengrad der Adresse. |
-| | Healthcare_Expenses | Numeric|`false` | Wieviel bezahlt den Patient. |
-| | Healthcare_Coverage |Numeric |`false` | Wieviel bezahlt die Krankenkasse. |
+| | LAT | NUMERIC | `false` | Breite der Adresse. |
+| | LON | NUMERIC | `false` | Längengrad der Adresse. |
+| | Healthcare_Expenses | NUMERIC|`false` | Wieviel bezahlt den Patient. |
+| | Healthcare_Coverage |NUMERIC |`false` | Wieviel bezahlt die Krankenkasse. |
 
+### dimCity
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | CITY | VARCHAR | `true` | Name der Stadt. |
+
+### dimEthnicity
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | ETHNICITY | VARCHAR | `true` | Ethnisch. |
+
+### dimGender
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | GENDER | VARCHAR | `true` | Geschlecht (`M`, `F`). |
+
+### dimLoinc
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | CODE | VARCHAR | `true` | LOINC Code. |
+| | DESCRIPTION | VARCHAR | `true` | Analyse oder Labortest nach LOINC. |
+
+### dimSnomed
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | CODE | VARCHAR | `true` | SNOMED-CT Code. |
+| | DESCRIPTION | VARCHAR | `true` | Beschreibung der Diagnose/Prozedur. |
+
+### dimMarital
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | MARITAL | VARCHAR | `true` | Familienstand (`M`, `S`). |
+
+### dimRace
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | RACE | VARCHAR | `true` | Hautfarbe. |
+
+### dimStudy
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+| :key: | ID | INTEGER | `true` | Primary Key. |
+| | STUDY | VARCHAR | `true` | Ursprung des Datasets. |
 
 ## Fakten Tabellen
-Information der CSV-Dateien.
 
-# Conditions
-## COVID-19 und Allergy
+
+### factCondition
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
-| | Start | Date (`YYYY-MM-DD`) | `true` | Datum der Diagnose. |
-| | Stop | Date (`YYYY-MM-DD`) | `false` | Datum der Heilung, wenn möglich |
-| :old_key: | Patient | UUID | `true` | Foreign key zu dem Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key zu dem Encounter.  |
-| | Code | String | `true` | SNOMED-CT |
-| | Description | String | `true` | Beschreibung der Diagnose. |
+|:old_key:  | PATIENT_PSPID | VARCHAR | `true` | Foreign Key zu dimPatient. |
+| | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
+| | DEATHYEAR | INTEGER | `false` | Todesjahr. |
+|:old_key: | MARITAL_ID | INTEGER | `false` | Foreign Key zu dimMarital. |
+|:old_key: | RACE_ID | INTEGER | `false` | Foreign Key zu dimRace. |
+|:old_key: | ETHNICITY_ID | INTEGER | `false` | Foreign Key zu dimEthnicity. |
+|:old_key: | GENDER_ID | INTEGER | `false` | Foreign Key zu dimGender. |
+|:old_key: | CITY_ID | INTEGER | `false` | Foreign Key zu dimCity. |
+|:old_key: | STUDY_ID | INTEGER | `false` | Foreign Key zu dimStudy. |
+| | AGE | INTEGER | `false` | Alter. |
+| | START | DATE (`YYYY-MM-DD`) | `true` | Datum der Diagnose. |
+| | STOP | DATE (`YYYY-MM-DD`) | `false` | Datum der Heilung, wenn möglich. |
+| | SNOMED | VARCHAR | `true` | Foreign Key zu dimSnomed (SNOMED-CT) |
 
-# Observations
-## COVID-19 und Allergy
+### factObservation
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
-| | Date | iso8601 UTC Date (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Analyse. |
-| :old_key: | Patient | UUID | `true` | Foreign key zu dem Patient. |
-| :old_key: | Encounter | UUID | `true` | Foreign key zu dem Encounter. |
-| | Code | String | `true` | Analyse oder Labortest nach LOINC |
-| | Description | String | `true` | Beschreibung der Analyse oder Labortest. |
-| | Value | String | `true` | Wert der Analyse. |
-| | Units | String | `false` | Einheiten. |
-| | Type | String | `true` | Datentyp von `Value`: `text` oder `numeric` |
+|:old_key:  | PATIENT_PSPID | VARCHAR | `true` | Foreign Key zu dimPatient. |
+| | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
+| | DEATHYEAR | INTEGER | `false` | Todesjahr. |
+|:old_key: | MARITAL_ID | INTEGER | `false` | Foreign Key zu dimMarital. |
+|:old_key: | RACE_ID | INTEGER | `false` | Foreign Key zu dimRace. |
+|:old_key: | ETHNICITY_ID | INTEGER | `false` | Foreign Key zu dimEthnicity. |
+|:old_key: | GENDER_ID | INTEGER | `false` | Foreign Key zu dimGender. |
+|:old_key: | CITY_ID | INTEGER | `false` | Foreign Key zu dimCity. |
+|:old_key: | STUDY_ID | INTEGER | `false` | Foreign Key zu dimStudy. |
+| | AGE | INTEGER | `false` | Alter. |
+| | DATE | DATE (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Analyse. |
+| | LOINC | VARCHAR | `true` | Foreign Key zu dimLoinc |
+| | VALUE | VARCHAR | `true` | Wert der Analyse. |
+| | UNITS | VARCHAR | `false` | Einheiten. |
+
+### factProcedure
+| | Spalten Name | Data Type | Required? | Beschreibung |
+|-|-------------|-----------|-----------|-------------|
+|:old_key:  | PATIENT_PSPID | VARCHAR | `true` | Foreign Key zu dimPatient. |
+| | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
+| | DEATHYEAR | INTEGER | `false` | Todesjahr. |
+|:old_key: | MARITAL_ID | INTEGER | `false` | Foreign Key zu dimMarital. |
+|:old_key: | RACE_ID | INTEGER | `false` | Foreign Key zu dimRace. |
+|:old_key: | ETHNICITY_ID | INTEGER | `false` | Foreign Key zu dimEthnicity. |
+|:old_key: | GENDER_ID | INTEGER | `false` | Foreign Key zu dimGender. |
+|:old_key: | CITY_ID | INTEGER | `false` | Foreign Key zu dimCity. |
+|:old_key: | STUDY_ID | INTEGER | `false` | Foreign Key zu dimStudy. |
+| | AGE | INTEGER | `false` | Alter. |
+| | DATE | DATE (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Analyse. |
+| | SNOMED | VARCHAR | `true` | Foreign Key zu dimSnomed |
+
+
+
+
 
 # Patients
 ## COVID-19 und Allergy
