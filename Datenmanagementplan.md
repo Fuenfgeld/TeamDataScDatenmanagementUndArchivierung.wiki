@@ -62,5 +62,6 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | Colab-Book | Erstellung der ETL Strecke, Data Lake und Data Warehouse| COVID19_Allergy_ETL.ipynb | .ipynb |29.01.2021 ||[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) |
 | SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
 | GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
+| Colab-Book | Erstellung der Exploratoriven Datenanalyse |  | .ipynb | 01.02.2021 ||[[5]] (https://colab.research.google.com/drive/1kySVFMZODpbQc1Of-PeFusueZ0ogqeCO#scrollTo=So1flHx45qeu) |
 
 ### 3.4. Data Sharing 
