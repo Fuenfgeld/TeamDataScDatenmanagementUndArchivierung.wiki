@@ -1,6 +1,6 @@
 # Tabellen und Views in Data Warehouse
 
-## Dimention Tabellen
+## Dimension Tabellen
 ### dimPatient
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
