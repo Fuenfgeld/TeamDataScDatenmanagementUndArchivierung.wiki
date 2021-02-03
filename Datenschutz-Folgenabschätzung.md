@@ -9,14 +9,36 @@
   - Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich die rassische oder ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen, Gewerkschaftszugehörig­keiten, genetische Informationen oder biometrische Daten zur eindeutigen Identifizierung einer natürlichen Person, Gesundheitsdaten oder Daten zum Sexualleben oder sexuellen Orientierung, strafrechtliche Verurteilungen, Straftaten oder damit zusammenhängende Sicherungs­maßregeln ergeben? Bejahendenfalls: DSFA notwendig.
 
 ### Personenbezogene Daten
+Die benutze Information sind synthetische Daten, bei denen personenbezogene Daten durch Simulation erstellt wurden.
+- Id
+- BIRTHDATE
+- DEATHDATE
+- SSN
+- DRIVERS
+- PASSPORT
+- PREFIX
+- FIRST
+- LAST
+- SUFFIX
+- MAIDEN
+- MARITAL
+- RACE
+- ETHNICITY
+- GENDER
+- BIRTHPLACE
+- ADDRESS
+- CITY
+- STATE
+- COUNTY
+- ZIP
+- LAT
+- LON
+- HEALTHCARE_EXPENSES
+- HEALTHCARE_COVERAGE
 
-Welche Personenbezogene Daten werden erfasst?
-(Beispiele: Name, Geburtsdatum, Adresse, E-Mail-Adresse, Rufnummer, Passwörter, Rechnungsdaten Gesundheitsdaten, ethnische Daten, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben; Straffälligkeiten sowie Daten über Kinder; genetische und biometrische Daten, Standortdaten)
+Für unseren Projekt wurde ein Pseudonymisierungsverfahren durchgeführt bei dem nicht relevante Information für die Auswertung herausgenommen wurde (	`SSN, DRIVERS, PASSPORT, PREFIX, FIRST, LAST, SUFFIX, MAIDEN, BIRTHPLACE, ADDRESS, STATE` und `COUNTY`), Datums (`BIRTHDATE` und `DEATHDATE`) auf Jahr vergröbert und `Id` in `md5-Hash` umgewandelt.
 
-
-Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?
-
-Wer hat Zugriffe?
+Im Rahme...
 
 ### Risiken 
 
