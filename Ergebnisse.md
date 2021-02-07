@@ -1,0 +1,2 @@
+Folgende Parameter wurden analysiert:
+
