@@ -41,7 +41,7 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
   - Oliver Hoelsken
   - Andreas Bucher
 
-* FAIR Kriterien 
+### 3.3. FAIR Kriterien 
 * Findable: [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)
 - Accessible
   - Rohen Daten: alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengans
@@ -50,7 +50,9 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
      - Oliver Hoelsken
      - Andreas Bucher
 
-* Interoperable – Format abgespeichert, die jede andere Software benutzen kann 
+* Interoperable 
+  - Die ursprüngliche Daten sind in comma-separated value (CSV)  Dateiformat.
+  - Das Data Warehouse ist eine SQLite-Datenbank (SQL)
 * Re-Usable 
 
 Dokumentation der ETL Strecke: [ETL Strecke](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
@@ -59,7 +61,7 @@ Tabellen /Schema: [Data Warehouse](https://github.com/Fuenfgeld/TeamDataScDatenm
 
 
 
-### 3.3. Datendokumentation und Metadaten erstellen 
+### 3.4. Datendokumentation und Metadaten erstellen 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
 | Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Version | Link
 | ----- | --- | --- | ---| --- | --- | --- | 
@@ -70,7 +72,7 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | Colab-Book | Erstellung der Exploratoriven Datenanalyse | PreliminaryAnalysisMod | .ipynb | 01.02.2021 || [[5](https://colab.research.google.com/drive/1kySVFMZODpbQc1Of-PeFusueZ0ogqeCO#scrollTo=So1flHx45qeu)] |
 
 
-### 3.4. Data Sharing 
+### 3.5. Data Sharing 
 
-### 3.5 System Umgebung
+### 3.6. System Umgebung
 [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
