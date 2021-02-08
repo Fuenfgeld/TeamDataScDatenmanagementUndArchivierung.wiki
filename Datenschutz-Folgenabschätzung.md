@@ -1,12 +1,9 @@
 # Datenschutz-Folgenabschätzung
 
-## Projektname bzw. DV-Verfahren/DV-Anwendung
+## Prädiktion des Krankheitsverlaufes bei COVID-19
+### Kurzbeschreibung des Projektes
 
-### Kurzbeschreibung des Projektes (Zweckbestimmung)
-
-- Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des Art. 35 Abs. 3 DS-GVO:
-  - Dient die Verarbeitung der Bewertung konkreter Persönlichkeitsaspekte zur Vorbereitung von Entscheidungen, die natürliche Personen erheblich beeinträchtigen können? Bejahendenfalls: DSFA notwendig.
-  - Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich die rassische oder ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen, Gewerkschaftszugehörig­keiten, genetische Informationen oder biometrische Daten zur eindeutigen Identifizierung einer natürlichen Person, Gesundheitsdaten oder Daten zum Sexualleben oder sexuellen Orientierung, strafrechtliche Verurteilungen, Straftaten oder damit zusammenhängende Sicherungs­maßregeln ergeben? Bejahendenfalls: DSFA notwendig.
+Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren.
 
 ### Personenbezogene Daten
 Die benutze Information sind **synthetische Daten**, bei denen personenbezogene Daten durch Simulation erstellt wurden.
@@ -33,8 +30,6 @@ Die benutze Information sind **synthetische Daten**, bei denen personenbezogene 
 - ZIP
 - LAT
 - LON
-- HEALTHCARE_EXPENSES
-- HEALTHCARE_COVERAGE
 
 Für unseren Projekt wurde ein Pseudonymisierungsverfahren durchgeführt bei dem nicht relevante Information für die Auswertung herausgenommen wurde (	`SSN, DRIVERS, PASSPORT, PREFIX, FIRST, LAST, SUFFIX, MAIDEN, BIRTHPLACE, ADDRESS, STATE` und `COUNTY`), Datums (`BIRTHDATE` und `DEATHDATE`) auf Jahr vergröbert und `Id` in `md5-Hash` umgewandelt.
 
