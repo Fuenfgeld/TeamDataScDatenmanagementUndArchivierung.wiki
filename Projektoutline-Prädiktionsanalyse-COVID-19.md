@@ -1,45 +1,47 @@
 # Outline Predictionsmodell COVID-19
 
+Studienarme: 
+Covid-19 positiven Patientien suchen als Studiengruppe 
+Covid-19 Test mit negativem Ergebnis als Referenz 
+
 ### Primary Outcome: 
-- Covid-19 positiven Patientien suchen als Studiengruppe (SARS-RNA detected)
-
-
-### Primary Outcome:
-
-Deaths in 2020 aus COVID Ordner: 25
-
+Notwendigkeit einer Intubation
 
 ### Secondary Outcome: 
-- Necessity of Treatment in Covid-19 Patients (Sauerstoff, Beatmung)
+Death 
 
-### Vergleich
+### Selektionsparameter
+Covid-19 positiven Patientien suchen als Studiengruppe (SARS-RNA detected)
+Covid-19 Test mit negativem Ergebnis als Referenz (SARS-RNA not detected)
+(jeweils aus Observation Tabelle)
+
 Verlauf der Krankheit (schwer / mild)
 - Schwerer Verlauf der Krankheit
-  - Intubierte Patienten als Kriterien für schweren Verlauf
-- Milder Verlauf der Krankheit
-  - Nicht intubierte Patienten als Kriterien für milden Verlauf 
+  - Intubierte Patienten (Tubus vorhanden) 
 
+- Milder Verlauf der Krankheit
+  - Nicht intubierte Patienten 
 
 ### Vorgehen:
 - Observations aus den anderen Studien zusammenführen 
   - Reference: Allergy (135 Patienten)
   - Studiengruppe: Covid-19 (1050 Patienten)
 
-### Einschlusskriterium: 
-- Vorliegen eines positives SARS-RNA Tests
-- SARVS-COV RNA zur Filterung (jeweils aus Observation Tabelle)
-
-### Zusätzlich: 
-Laborparametern aus den Allergiepatienten zur Referenz wo vorhanden.
-
-### Laborparameter:
+### Studienparameter Laborwerte: 
+Attribute mit Laborparametern aus den Allergiepatienten zur Referenz wo vorhanden.
 - Lymphocyte / Neutrophile ratio und Outcome/Erkrankungsschwere
 - SOFA Scores (Intensivmedizin)
 - Aminotransferase, O2-Sättigung
 
-### Populations-Statistik:
-Vergleich Vorerkrankungen (aus Conditions die Anzahl der Vorerkrankungen pro Gruppe)
-Vergleich demographische Daten (aus Patients Age, Hautfarbe, Stadt, etc.)
+### Studienparameter Population:
+Vergleich Vorerkrankungen (aus Conditions) 
+- Anzahl der Vorerkrankungen pro Gruppe
+
+Vergleich demographische Daten (aus Patients)
+- Age
+- Ethnicity
+- Stadt
+
 
 
 
