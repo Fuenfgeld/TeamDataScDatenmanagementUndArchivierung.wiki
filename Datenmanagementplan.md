@@ -42,7 +42,7 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
   - Andreas Bucher
 
 * FAIR Kriterien 
-* Findable 
+* Findable: [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)
 - Accessible
   - Rohen Daten: alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengans
   - Verarbeitete Daten: 
@@ -57,9 +57,7 @@ Dokumentation der ETL Strecke: [ETL Strecke](https://github.com/Fuenfgeld/TeamDa
 
 Tabellen /Schema: [Data Warehouse](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung) 
 
-|Spalten Name|Typ|Beschreibung|QuellDatenbank|Quelltabelle|QuellSpalte|
-| Diagnose Code	| String | Snomed | Diagnose Code | SourceDB | Procedures | Code | 
-| ----- | --- | --- | ---| --- | --- | --- | 
+
 
 ### 3.3. Datendokumentation und Metadaten erstellen 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
