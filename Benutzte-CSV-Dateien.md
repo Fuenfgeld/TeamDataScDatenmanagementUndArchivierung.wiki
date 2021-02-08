@@ -1,6 +1,8 @@
 # CSV Dateien zur Erstellun der Datenbank
 
-## CSV/Tabellen
+Für die Umsetzung dieses Projekts benötigt das Skript [COVID19_Allergy_ETL.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) die Information der CSV-Dateien von **COVID-19** und **Allergy** aus dem Data Set  [Synthea<sup>TM</sup> Patient Generator](https://github.com/synthetichealth/synthea). Aus diesem Data Set werden die Dateien `patients.csv`, `observations.csv`, `procedures.csv` und `conditions.csv` der vorherigen Pathologien genutzt.
+
+## Information der CSV-Dateien
 
 | Datei| Beschreibung |
 |------|-------------|
@@ -9,7 +11,7 @@
 | [`patients.csv`](#patients) | Demographische Daten der COVID-19/Allergy Patienten. |
 | [`procedures.csv`](#procedures) | Prozeduren und Operationen Daten der COVID-19/Allergy Patienten. |
 
-# Information der CSV-Dateien.
+# Beschreibung der CSV-Dateien.
 
 ## Conditions
 ### COVID-19 und Allergy
