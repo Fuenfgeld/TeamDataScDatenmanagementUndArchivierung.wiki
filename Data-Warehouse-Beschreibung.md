@@ -1,6 +1,10 @@
 # Tabellen und Views in Data Warehouse
 
+Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Datenmodell. Diese bestehet aus Dimensionstabellen, Faktentabellen und Views.
+ 
 ## Dimension Tabellen
+
+Die Dimensionstabellen speichern die „beschreibenden“ Daten oder Metadaten wie LOINC-CODE oder IDs.
 ### dimPatient
 | | Spalten Name | Data Type | Required? | Beschreibung |
 |-|-------------|-----------|-----------|-------------|
@@ -60,8 +64,9 @@
 | :key: | ID | INTEGER | `true` | Primary Key. |
 | | STUDY | VARCHAR | `true` | Ursprung des Datasets. |
 
-## Fakten Tabellen
+## Faktentabellen
 
+Die Faktentabellen verwalten die Daten und enthalten Kenn- oder Ergebniszahlen wie Ergebnisse der Messungen oder Beobachtungen.
 
 ### factCondition
 | | Spalten Name | Data Type | Required? | Beschreibung |
@@ -115,6 +120,8 @@
 | | SNOMED | VARCHAR | `true` | Foreign Key zu dimSnomed |
 
 ## Views
+
+Die Views dienen die Erleichterung der Data Analysis, sodass die `joins` in den Views schon eingebaut sind.
 
 ### v_patients
 | Spalten Name | Data Type |
@@ -182,6 +189,6 @@
 |DESCRIPION|VARCHAR|
 |STUDY | VARCHAR |
 
-# Schema der Data Warehouse
+# Schema des Data Warehouses
 
 ![projekt_covid_allergy_schema](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
