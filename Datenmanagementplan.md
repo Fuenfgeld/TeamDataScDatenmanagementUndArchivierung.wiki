@@ -76,3 +76,6 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 
 ### 3.6. System Umgebung
 [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
+
+### 3.7. Archivierung
+Eine Beschreibung erfolgt im [Archivierungskonzept](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Archivierungskonzept)
