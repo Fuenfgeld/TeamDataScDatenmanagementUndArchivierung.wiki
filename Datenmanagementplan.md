@@ -8,7 +8,7 @@
 | Projektbeschreibung und Datensatzbeschreibung | Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren. |
 | Projektlaufzeit (Beginn/Ende) | 04-01-2021 - 12-02-2021 |
 | Forschungsförderer und –Programm bzw. Eigenfinanzierung  | Projekt wird im Rahmen des BIDS erstellt|
-| Projektleiter ICON | Andreas Bucher, Abel Hodelin-Hernandez, Oliver Hoelsken |
+| Projektleiter ICON | Andreas Bucher, Abel Hodelin-Hernandez, Oliver Hoelsken  |
 | Studienleiter (PI) | Andreas Bucher, Abel Hodelin-Hernandez, Oliver Hoelsken |
 | Zuständige Ethikkommission | NA |
 | Relevante Policies | NA |
@@ -19,7 +19,7 @@
 ## 2. Verantwortlichkeiten (Kontaktdaten)
 | Rolle | Name / Kontakdaten | Kommentar |
 | ------------- | ------------- | ------- |
-| Forscher  | Abel Hodelin-Hernandez, Andreas Bucher, Oliver Hölsken |    |
+| Forscher  | Abel Hodelin-Hernandez, Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
 | DIZ, optional  | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten   | |
 | Externe Partner | ||
 
