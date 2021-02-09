@@ -32,15 +32,18 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 
 ## 2. Risikofaktorenanalyse
 ### 2.1 Patientenbezogene Risikofaktoren
-**Alter**
 
-Abbildung 3: Violin- und Swarmplot (AlteR)
+**2.1.1 Alter**
+
+Abbildung 3: Violin- und Swarmplot (Alter)
+
+![Abbildung 3](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%203_Swarm%2BViolin%20Alter.png)
 
 Tabelle 1: Altersverteilung
 |Parameter | Severe | Mild
 |-----|-----|------|
 |N    |23 |928 |  
-Mittelwert  |   65.17 | 41.79
+Arithm. Mittelwert  |   65.17 | 41.79
 Standardabweichung | 25.38 | 24.02
 Min |       22 | 1
 25% Q |       49| 22
@@ -49,12 +52,22 @@ Min |       22 | 1
 Max |      104 | 111
 
 **Zusammenfassung:**
-Das Durschnittsalter der Patienten in der Gruppe "Severe COVID-19" war 65 Jahre
-Das Durschnittsalter der Patienten in der Gruppe "Mild COVID-19" war 41 Jahre
-Der **Altersunterschied** ist **statistisch** signifikant (P < 5%, Welch-T-Test)
+* Das Durchschnittsalter der Patienten in der Gruppe "Severe COVID-19" war 65 Jahre
+* Das Durchschnittsalter der Patienten in der Gruppe "Mild COVID-19" war 41 Jahre
+* Der **Altersunterschied** ist **statistisch** signifikant (P < 5%, Welch-T-Test, 'pvalue=0.00022433935143062984')
 
 **Interpretation:**
+
 Alter ist ein vermutlich ein Risikofaktor für einen schweren Verlauf.
+
+_Quellen_
+
+* T-Test Dokumentation auf [scipy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
+* Wikipedia-Eintrag zum [Welch-T-Test](https://en.wikipedia.org/wiki/Welch%27s_t-test)
+
+**2.1.2 Alter**
+
+
 
 
 
