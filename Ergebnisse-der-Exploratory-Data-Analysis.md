@@ -30,6 +30,9 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 
 ![Abbildung 1](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%201_Ein-%20und%20Ausschlusskriterien.v2.png)
 
+## 2. Risikofaktorenanalyse
+### 2.1 Patientenbezogene Risifaktoren
+**Alter**
 
 
 
