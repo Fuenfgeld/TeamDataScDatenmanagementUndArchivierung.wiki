@@ -31,6 +31,7 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 
 
 
+
 Die folgenden Faktoren konnten identifiziert werden und sind gegebenfalls relevant für die Prädiktion, ob eine COVID-19 Infektion einen schweren Verlauf nimmt:
 
 
