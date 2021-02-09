@@ -26,7 +26,9 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 
 # Ergebnisse
 ## 1. Ein- und Ausschlusskriterien
-* Insgesamt wurden die Datensätze von 951 Patienten analysiert , 348 wurden wegen nicht vorhandener oder negativer PCR ausgeschlossen (s. Abbildung 1).
+* Insgesamt wurden die Datensätze von 951 Patienten analysiert , 348 wurden wegen nicht vorhandener oder negativer PCR ausgeschlossen (Abb. 1):
+
+![Abbildung 1](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%201_Ein-%20und%20Ausschlusskriterien_s.png).
 
 
 
