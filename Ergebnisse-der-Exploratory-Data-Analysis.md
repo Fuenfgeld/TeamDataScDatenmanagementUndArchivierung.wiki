@@ -1,2 +1,38 @@
-Folgende Parameter wurden analysiert:
+# Abstract
+Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu identifizieren, die mit einem schweren Verlauf der COVID-19 Erkrankung korrelieren.
 
+# Methoden
+Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verlaufen (Outcome: Endotracheale Intubation im Verlaufe der Krankheit), während der weit überwiegende Anteil der Erkrankungen mild verläuft.
+Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N= ...). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N= ) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N= ...). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
+
+1. Patientencharakteristika und Vorerkrankungen
+
+* Alter
+* Geschlecht
+* Body-Mass-Index (BMI)
+* Diabetes (SNOMED 44054006)
+* Koronare Herzerkrankung (SNMOED 53741008)
+
+2. Klinik
+
+* Sauerstoffgabe (SNOMED 371908008)
+* Fieber (SNOMED 386661006)
+* Geschmacksverlust (SNOMED 36955009)
+
+3. Laborwerte
+
+* Glomeruläre Filtrationsrate (LOINC 33914-3)
+* Lymphozyten zu Neutrophilen-Verhältnis im Blut (LOINC 731-0/770-8)
+
+# Ergebnisse
+Die folgenden Faktoren konnten identifiziert werden und sind gegebenfalls relevant für die Prädiktion, ob eine COVID-19 Infektion einen schweren Verlauf nimmt:
+
+
+# Zusammenfassung/Einordnung
+
+Diese Datensätze könnten in Bezug zu weiteren klinischen Studien (https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html) gesetzt werden.
+
+# Hinweise
+Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
+
+https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
