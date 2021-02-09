@@ -3,7 +3,7 @@ Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu 
 
 # Methoden
 Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verlaufen (Outcome: Endotracheale Intubation im Verlaufe der Krankheit), während der weit überwiegende Anteil der Erkrankungen mild verläuft.
-Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N= ...). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N= ) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N= ...). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
+Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=951). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N= ) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N= ...). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
 
 1. Patientencharakteristika und Vorerkrankungen
 
@@ -25,6 +25,12 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 * Lymphozyten zu Neutrophilen-Verhältnis im Blut (LOINC 731-0/770-8)
 
 # Ergebnisse
+## 1. Ein- und Ausschlusskriterien
+* Insgesamt wurden die Datensätze von 951 Patienten analysiert , 348 wurden wegen nicht vorhandener oder negativer PCR ausgeschlossen (s. Abbildung 1).
+
+
+
+
 Die folgenden Faktoren konnten identifiziert werden und sind gegebenfalls relevant für die Prädiktion, ob eine COVID-19 Infektion einen schweren Verlauf nimmt:
 
 
