@@ -31,9 +31,30 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 ![Abbildung 1](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%201_Ein-%20und%20Ausschlusskriterien.v2.png)
 
 ## 2. Risikofaktorenanalyse
-### 2.1 Patientenbezogene Risifaktoren
+### 2.1 Patientenbezogene Risikofaktoren
 **Alter**
 
+Abbildung 3: Violin- und Swarmplot (AlteR)
+
+Tabelle 1: Altersverteilung
+|Parameter | Severe | Mild
+|-----|-----|------|
+|N    |23 |928 |  
+Mittelwert  |   65.17 | 41.79
+Standardabweichung | 25.38 | 24.02
+Min |       22 | 1
+25% Q |       49| 22
+50% Q |    68 | 39
+75% Q |    83.5 | 61
+Max |      104 | 111
+
+**Zusammenfassung:**
+Das Durschnittsalter der Patienten in der Gruppe "Severe COVID-19" war 65 Jahre
+Das Durschnittsalter der Patienten in der Gruppe "Mild COVID-19" war 41 Jahre
+Der **Altersunterschied** ist **statistisch** signifikant (P < 5%, Welch-T-Test)
+
+**Interpretation:**
+Alter ist ein vermutlich ein Risikofaktor für einen schweren Verlauf.
 
 
 
