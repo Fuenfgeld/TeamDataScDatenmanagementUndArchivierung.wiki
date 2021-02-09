@@ -3,3 +3,6 @@ Hier geht es vor allem darum die relevanten schon vorhandenen Wiki Seiten, Daten
 Ziele der Archivierung:
 1. Die Forschungsergebnisse sollen reproduzierbar sein.
 2. Die Forschungsergebnisse sollen den FAIR Kriterien umsetzen.
+
+Dieses Archivierungskonzept wurde mit Hilfe der folgenden Quellen erstellt:
+1. Wilkinson et al., Sci Data. 2016 Mar 15;3:160018. doi: [10.1038/sdata.2016.18](https://www.nature.com/articles/sdata201618). (Open Access)
