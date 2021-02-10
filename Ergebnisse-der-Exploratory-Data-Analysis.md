@@ -198,7 +198,7 @@ Die folgenden Spalten wurden ergänzt:
 |33914-3|	Glomerular filtration rate/1.73 sq M.predicted|GFR|
 |731-0	| Lymphocytes [#/volume] in Blood by Automated count||
 |751-8	| Neutrophils [#/volume] in Blood by Automated count||
-| - |Lymphozyten / Neutrophilen Verhältnis |LNR|
+| - |Neutrophilen Verhältnis/Lymphozyten /  |NLR|
 
 
 
