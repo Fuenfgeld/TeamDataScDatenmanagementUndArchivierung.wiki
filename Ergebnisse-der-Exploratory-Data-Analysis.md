@@ -31,6 +31,7 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 ![Abbildung 1](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%201_Ein-%20und%20Ausschlusskriterien.v2.png)
 
 ## 2. Risikofaktorenanalyse
+
 ### 2.1 Patientenbezogene Risikofaktoren
 
 **2.1.1 Alter**
@@ -65,33 +66,14 @@ _Quellen_
 * T-Test Dokumentation auf [scipy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
 * Wikipedia-Eintrag zum [Welch-T-Test](https://en.wikipedia.org/wiki/Welch%27s_t-test)
 
+
 **2.1.2 Geschlecht**
 
+Das Geschlecht in beiden Gruppen wurde analysiert.
 
-![Abbildung 4: Geschlecht nach Gruppe]df_patient_covid
+Abbildung 4: Geschlecht nach Gruppe
 
-
-Tabelle 2: Geschlecht
-|Parameter | Severe | Mild
-|-----|-----|------|
-|M (%) | 60,8 |48,9|  
-| F (%) | 39,2 |51,1 |
-
-
-**Zusammenfassung:**
-* 14 von 23 (=60,8%) der Patienten in der Gruppe "Severe COVID-19" waren Männer.
-* 454 von 928 (=48,9%) In der Gruppe "Mild COVID-19" waren Männern, 51,1% Frauen
-
-**Interpretation:**
-
-Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schweren Verlauf.
-
-
-**2.1.3 Geschlecht**
-
-
-![Abbildung 4: Geschlecht nach Gruppe](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%204_Countplot_Geschlecht.png)
-
+![Abbildung 4: Geschlecht nach Gruppe](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%204_Countplot_Geschlecht.s.png)
 
 Tabelle 2: Geschlecht
 |Parameter | Severe | Mild
@@ -108,6 +90,48 @@ Tabelle 2: Geschlecht
 
 Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schweren Verlauf.
 
+
+**2.1.3 Vorerkrankungen und weitere Risikofaktoren**
+
+Es wurde gezielt nach den Vorerkrankungen **Koronare Herzerkrankung** und **Übergewicht/BMI > 30** gesucht (Abbildung 5 A und B). Außerdem wurde die Häufigkeit der Merkmale "Etnicity/Race" und "Geschlecht" in den beiden Gruppen analysiert (Abbildung 5 C und D).
+
+Es wurden folgende Spalten eingefügt:
+
+1. GENDER
+
+| GENDER_ID | GENDER |
+|-|-|
+| 1 | F|
+| 2 | M|
+
+2. RACE
+
+| RACE_ID | RACE |
+|-|-|
+|1|white|
+|2| black|
+|3|asian|
+|4|native|
+
+3. BMI	
+
+|Wert|Beschreibung|
+|-|-|
+|0 |Nein|
+|1 |30+ - obesity (finding)| 
+|2 |40+ - severely obese (finding)| 
+
+4. CORONARY_HEART_DISEASE
+	
+|Wert|Beschreibung|
+|-|-|
+|0 |Nein|
+|1 |Ja| 
+
+
+![Abbildung 5: Vorerkrankungen und Patientencharakteristika](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.pdf)
+
+![](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.pdf)
 
 # Zusammenfassung/Einordnung
 
