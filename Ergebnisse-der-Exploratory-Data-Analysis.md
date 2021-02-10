@@ -14,20 +14,20 @@ Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu 
 # Methoden
 Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verlaufen (Outcome: Endotracheale Intubation im Verlaufe der Krankheit), während der weit überwiegende Anteil der Erkrankungen mild verläuft. Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=951). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N=23) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N=928). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
 
-1. Patientencharakteristika und Vorerkrankungen
+**1. Patientencharakteristika und Vorerkrankungen**
 
 * Alter
 * Geschlecht
 * Body-Mass-Index (BMI)
 * Koronare Herzerkrankung (SNMOED 53741008)
 
-2. Klinik
+**2. Klinik**
 
 * Sauerstoffgabe (SNOMED 371908008)
 * Fieber (SNOMED 386661006)
 * Geschmacksverlust (SNOMED 36955009)
 
-3. Laborwerte
+**3. Laborwerte**
 
 * Glomeruläre Filtrationsrate (LOINC 33914-3)
 * Neutrophilen-zu Lymphozyten-Verhältnis im Blut (LOINC 770-8/731-0)
