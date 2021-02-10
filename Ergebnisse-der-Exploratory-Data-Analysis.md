@@ -63,7 +63,7 @@ Max |      104 | 111
 _**Tabelle: Alter Statistischer Test**_
 |Parameter| Test| P-Wert | Interpretation
 |-----|-----|------|---|
-|Alter | tandard independent 2 sample t-test | 4.668598376174012e-06 | statistisch signifikant
+|Alter | standard independent 2 sample t-test | 4.668598376174012e-06 | statistisch signifikant
 
 **Zusammenfassung:**
 * Das Durchschnittsalter der Patienten in der Gruppe "Severe COVID-19" war 65 Jahre
