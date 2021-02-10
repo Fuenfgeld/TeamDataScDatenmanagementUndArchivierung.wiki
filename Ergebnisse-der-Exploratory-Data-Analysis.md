@@ -172,7 +172,7 @@ Es wurden folgende Spalten eingefügt:
 |1 |Ja| 
 
 
-![Abbildung 7](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%207_Klinik.png)
+![Abbildung 7](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%207_Klinik.v2.png)
 
 
 **Zusammenfassung:**
@@ -272,9 +272,9 @@ https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studi
 # Quellen
 
 1. [Seaborn (Tutorial)](https://seaborn.pydata.org/tutorial/data_structure.html)
-2. [pandas](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)das: 
+2. [pandas](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html) 
 3. [t Test using scipy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
-4. [t Test auf Wikipedia] (https://en.wikipedia.org/wiki/Welch%27s_t-test)
+4. [t Test auf Wikipedia](https://en.wikipedia.org/wiki/Welch%27s_t-test)
 
 # Versionen
 
