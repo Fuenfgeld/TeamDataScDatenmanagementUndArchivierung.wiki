@@ -185,8 +185,20 @@ Es wurden folgende Spalten eingefügt:
 * Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
 * Anzumerken ist, dass es natürlich aufgrund der Intubation zwangsweise zu einer Beatmung und somit meistens Sauerstoffgabe kommt. Hier liegt eine potentielle Fehlerquelle. Es bleibt auszuwerten, ob die Maßnahme "Sauerstoffgabe" zeitlich vor der Intubation bei den Patienten codiert wurde, damit eine prädiktive Aussage möglich ist.
 
+### 2.3 Labor
+
+Es wurde gezielt nach der 
+1. **Glomerulären Filtrationsrate (GFR)** als Surrogat-Marker für die **Nierenfunktion** und nach dem
+2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung**.
+
+
+
 
 # Zusammenfassung/Einordnung
+
+* Vor allem eine zeitliche Einordnung sollte erfolgen.
+* Machine Learning könnte verwendet werden, um klinische Entscheidungs-Bäume/Algorithmen zu erstellen.
+* Ein Problem ist die kleine Gruppengröße der schwer erkrankten Patienten, die Fallzahl sollte erhöht werden.
 
 Diese Datensätze könnten in Bezug zu weiteren klinischen Studien (https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html) gesetzt werden.
 
