@@ -68,7 +68,7 @@ _Quellen_
 **2.1.2 Geschlecht**
 
 
-![Abbildung 4: Geschlecht nach Gruppe](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%204_Countplot_Geschlecht.png)
+![Abbildung 4: Geschlecht nach Gruppe]df_patient_covid
 
 
 Tabelle 2: Geschlecht
