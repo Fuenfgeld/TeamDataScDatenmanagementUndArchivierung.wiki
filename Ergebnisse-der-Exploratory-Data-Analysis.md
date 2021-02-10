@@ -65,8 +65,16 @@ _Quellen_
 * T-Test Dokumentation auf [scipy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
 * Wikipedia-Eintrag zum [Welch-T-Test](https://en.wikipedia.org/wiki/Welch%27s_t-test)
 
-**2.1.2 Alter**
+**2.1.2 Geschlecht**
 
+Abbildung 4
+
+
+Tabelle 2: Geschlecht
+|Parameter | Severe | Mild
+|-----|-----|------|
+|M (%) | 60,8 |48,9|  
+| F (%) | 39,2 |51,1 |
 
 
 
