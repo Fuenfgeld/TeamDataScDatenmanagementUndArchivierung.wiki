@@ -1,16 +1,24 @@
-# Abstract
-Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu identifizieren, die mit einem schweren Verlauf der COVID-19 Erkrankung korrelieren.
+#Hinweise
+
+* Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
+
+https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
+
+Der Code zur EDA kann unter folgendem Link abgerufen werden:
+
+
+
+# Zentrale Forschungsfrage
+Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu identifizieren, die mit einem schweren Verlauf der COVID-19 Erkrankung korrelieren. Dies könnte entscheidend bei der Einschätzung helfen, welche Patienten gefährdet für einen schweren Verlauf sind (Risikogruppen). Darüber hinaus sollen klinische und Laborparameter identifiziert werden, die mit einem schweren Verlauf korrelieren, um frühzeitig handeln zu können und die betroffenen Patienten einer Intensivtherapie zuzuführen.
 
 # Methoden
-Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verlaufen (Outcome: Endotracheale Intubation im Verlaufe der Krankheit), während der weit überwiegende Anteil der Erkrankungen mild verläuft.
-Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=951). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N= ) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N= ...). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
+Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verlaufen (Outcome: Endotracheale Intubation im Verlaufe der Krankheit), während der weit überwiegende Anteil der Erkrankungen mild verläuft. Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=951). Patienten, die im Rahmen des Klinikaufenthaltes intubiert worden sind, wurden in die Studiengruppe "SEVERE COVID-19" (N=23) eingeschlossen, Patienten, die nicht intubiert wurden, in die Kontrollgruppe "MILD COVID-19" (N=928). Aufgrund einer Literaturrecherche sind folgende Faktoren im Rahmen einer Exploratory Data Analysis (EDA) genauer untersucht worden:
 
 1. Patientencharakteristika und Vorerkrankungen
 
 * Alter
 * Geschlecht
 * Body-Mass-Index (BMI)
-* Diabetes (SNOMED 44054006)
 * Koronare Herzerkrankung (SNMOED 53741008)
 
 2. Klinik
@@ -22,7 +30,7 @@ Einschlusskriterium war ein direkter SARS-Coronavirus-2 Nachweis mittels PCR (N=
 3. Laborwerte
 
 * Glomeruläre Filtrationsrate (LOINC 33914-3)
-* Lymphozyten zu Neutrophilen-Verhältnis im Blut (LOINC 731-0/770-8)
+* Neutrophilen-zu Lymphozyten-Verhältnis im Blut (LOINC 770-8/731-0)
 
 # Ergebnisse
 ## 1. Ein- und Ausschlusskriterien
@@ -93,7 +101,7 @@ Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schwere
 
 **2.1.3 Vorerkrankungen und weitere Risikofaktoren**
 
-Es wurde gezielt nach den Vorerkrankungen **Koronare Herzerkrankung** und **Übergewicht/BMI > 30** gesucht (Abbildung 5 A und B). Außerdem wurde die Häufigkeit der Merkmale "Ethnicity/Race" und "Geschlecht" in den beiden Gruppen analysiert (Abbildung 5 C und D). Darüberhinaus wurde eine Korrelationsmatrix erstellt (Abbildung 5 E).
+Es wurde gezielt nach den Vorerkrankungen **Koronare Herzerkrankung** und **Übergewicht/BMI > 30** gesucht (Abbildung 5 A und B). Außerdem wurde die Häufigkeit der Merkmale "Ethnicity/Race" und "Geschlecht" in den beiden Gruppen analysiert (Abbildung 5 C und D). Darüber hinaus wurde eine Korrelationsmatrix erstellt (Abbildung 5 E).
 
 Es wurden folgende Spalten eingefügt:
 
@@ -132,8 +140,8 @@ Es wurden folgende Spalten eingefügt:
 
 
 **Zusammenfassung:**
-* Es zeigt sich, dass die Merkmale Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
-* Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit dem Verlauf.
+* Es zeigt sich, dass die Merkmale **Übergewicht**, **Koronare Herzerkrankung**, **race=black** und das **männliche Geschlecht** häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
+* Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit der Erkrankungsschwere.
 * Interessanterweise korreliert das Merkmal "Verstorben (DEATHYEAR vor 2021, also verstorben im Laufe der Studie" sehr stark negativ mit dem Verlauf.
 
 **Interpretation:**
@@ -146,7 +154,7 @@ Es wurden folgende Spalten eingefügt:
 
 ### 2.2 Symptome/Maßnahmen 
 
-Es wurde gezielt nach **Fieber/FEVER**, **Sauerstoffgabe/Oxygen administration by mask** und **Geschmacksverlust/Loss of taste" gesucht (Abbildung 7 A-C und B). Darüberhinaus wurde eine Korrelationsmatrix erstellt (Abbildung 7 D).
+Es wurde gezielt nach **Fieber/FEVER**, **Sauerstoffgabe/Oxygen administration by mask** und **Geschmacksverlust/Loss of taste" gesucht (Abbildung 7 A-C und B). Darüber hinaus wurde eine Korrelationsmatrix erstellt (Abbildung 7 D).
 
 Es wurden folgende Spalten eingefügt:
 
@@ -176,20 +184,19 @@ Es wurden folgende Spalten eingefügt:
 
 
 **Zusammenfassung:**
-* Es zeigt sich, dass die Merkmale Fieber und Sauerstoffgabe häufiger sind in der Studiengruppe, allerdings ist der Geschmacksverlust häufiger in der Kontrollgruppe. 
+* Es zeigt sich, dass die Merkmale **Fieber** und **Sauerstoffgabe** häufiger sind in der Studiengruppe, allerdings ist der Geschmacksverlust häufiger in der Kontrollgruppe. 
 * Eine Korrelationsanalyse ergibt dementsprechend eine positive Korrelation für Fieber und Sauerstoffgabe mit dem Verlauf, während der Geschmacksverlust negativ mit der Erkrankungsschwere korreliert.
 
 **Interpretation:**
 
-* Fieber und Sauerstoffgabe ist häufiger bei schweren Verläufen, Geschmacksverlust seltener.
-* Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
+* Fieber und Sauerstoffgabe sind häufiger bei schweren Verläufen, Geschmacksverlust seltener.
 * Anzumerken ist, dass es natürlich aufgrund der Intubation zwangsweise zu einer Beatmung und somit meistens Sauerstoffgabe kommt. Hier liegt eine potentielle Fehlerquelle. Es bleibt auszuwerten, ob die Maßnahme "Sauerstoffgabe" zeitlich vor der Intubation bei den Patienten codiert wurde, damit eine prädiktive Aussage möglich ist.
 
 ### 2.3 Labor
 
 Es wurde gezielt nach der 
 1. **Glomerulären Filtrationsrate (GFR)** als Surrogat-Marker für die **Nierenfunktion** (Abbildung 8 A) und nach dem
-2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung** (Abbildung 8 B). Die Korrelationsanalyse ist in Abbildung 8 C dargestellt.
+2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung** (Abbildung 8 B). Die Korrelationsmatrix ist in Abbildung 8 C dargestellt.
 
 Die folgenden Spalten wurden ergänzt:
 
@@ -240,15 +247,20 @@ max      | 9.8  | 7.4
 
 mean=Arithmetisches Mittel, std=Standardabweichung, min=kleinster Wert, max=größter Wert. Prozentangaben beziehen sich auf das IQR. Pandas Dokumentation [hier](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html). 
 
+_**Tabelle 5: Labor Statistische Tests**_
+|Parameter| Test| P-Wert | Interpretation
+|-----|-----|------|---|
+GFR | standard independent 2 sample t-test | 0.4997317622557662 | Nicht signifikant
+NLR  | Welch's unequal variances t-test | 5.588936551891042e-06 | Signifikant
+
 **Zusammenfassung:**
-* Es zeigt sich, dass die Merkmale Fieber und Sauerstoffgabe häufiger sind in der Studiengruppe, allerdings ist der Geschmacksverlust häufiger in der Kontrollgruppe. 
-* Eine Korrelationsanalyse ergibt dementsprechend eine positive Korrelation für Fieber und Sauerstoffgabe mit dem Verlauf, während der Geschmacksverlust negativ mit der Erkrankungsschwere korreliert.
+* Es zeigt sich, dass das Neutrophilen-zu Lymphozytenverhältnis signifikant höher in der Studiengruppe ist. Der Unterschied in der GFR ist nur gering (leicht erhöht in der Studiengruppe) und statistisch nicht signifikant.
+* Eine Korrelationsanalyse ergibt dementsprechend eine starke positive Korrelation für den Wert des NLR mit der Erkrankungsschwere. 
 
 **Interpretation:**
 
-* Fieber und Sauerstoffgabe ist häufiger bei schweren Verläufen, Geschmacksverlust seltener.
-* Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
-* Anzumerken ist, dass es natürlich aufgrund der Intubation zwangsweise zu einer Beatmung und somit meistens Sauerstoffgabe kommt. Hier liegt eine potentielle Fehlerquelle. Es bleibt auszuwerten, ob die Maßnahme "Sauerstoffgabe" zeitlich vor der Intubation bei den Patienten codiert wurde, damit eine prädiktive Aussage möglich ist.
+* Eine starke Erhöhung des **NLR** könnte Hinweis auf einen schweren COVID-19 Verlauf sein.
+* Anzumerken ist, dass der Zeitpunkt der Blutentnahme nicht genau definiert wurde (bei Aufnahme/vor Entlassung)
 
 
 # Zusammenfassung/Einordnung
@@ -258,12 +270,10 @@ mean=Arithmetisches Mittel, std=Standardabweichung, min=kleinster Wert, max=grö
 * Maschine Learning könnte verwendet werden, um klinische Entscheidungs-Bäume/Algorithmen zu erstellen.
 * Ein Problem ist die kleine Gruppengröße der schwer erkrankten Patienten, die Fallzahl sollte erhöht werden.
 
-# Hinweise
+# Relevanz
 
-* Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
-
-https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
-
+* Die Aussagen dieser Studie können helfen, konkrete Therapieempfehlungen bei nachgewiesener SARS-CoV-2 Infektion zu liefen
+* Darüber hinaus können besonders vulnerable Gruppen identifiziert werden, diese sollten zuerst geimpft und besonders geschützt werden.
 * Diese Datensätze könnten potenziell in Bezug zu weiteren klinischen COVID-19 Studien gesetzt werden. Eine Sammlung findet sich unter folgendem Link:
 
 https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html
