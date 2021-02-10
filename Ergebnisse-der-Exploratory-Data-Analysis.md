@@ -93,7 +93,7 @@ Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schwere
 
 **2.1.3 Vorerkrankungen und weitere Risikofaktoren**
 
-Es wurde gezielt nach den Vorerkrankungen **Koronare Herzerkrankung** und **Übergewicht/BMI > 30** gesucht (Abbildung 5 A und B). Außerdem wurde die Häufigkeit der Merkmale "Etnicity/Race" und "Geschlecht" in den beiden Gruppen analysiert (Abbildung 5 C und D).
+Es wurde gezielt nach den Vorerkrankungen **Koronare Herzerkrankung** und **Übergewicht/BMI > 30** gesucht (Abbildung 5 A und B). Außerdem wurde die Häufigkeit der Merkmale "Ethnicity/Race" und "Geschlecht" in den beiden Gruppen analysiert (Abbildung 5 C und D). Darüberhinaus wurde eine Korrelationsmatrix erstellt (Abbildung 5 E).
 
 Es wurden folgende Spalten eingefügt:
 
@@ -128,10 +128,21 @@ Es wurden folgende Spalten eingefügt:
 |0 |Nein|
 |1 |Ja| 
 
+![Abbildung 5](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.web.png)
 
-![Abbildung 5: Vorerkrankungen und Patientencharakteristika](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.pdf)
 
-![](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.pdf)
+**Zusammenfassung:**
+* Es zeigt sich, dass das Merkmal Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
+* Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit dem Verlauf.
+* Interessanterweise korreliert das Merkmal "Verstorben (DEATHYEAR vor 2021, also verstorben im Laufe der Studie" sehr stark negativ mit dem Verlauf.
+
+**Interpretation:**
+
+* Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht sind vermutlich Risikofaktoren für einen schweren Verlauf, wenn auch die Gewichtung (relatives Risk Ratio) und die statistische Signifikanz nicht berechnet wurden.
+* Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
+
+![](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%206_Verstorben.png)
+
 
 # Zusammenfassung/Einordnung
 
