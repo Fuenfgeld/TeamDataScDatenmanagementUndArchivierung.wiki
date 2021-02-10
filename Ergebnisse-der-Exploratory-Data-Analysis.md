@@ -86,7 +86,27 @@ Tabelle 2: Geschlecht
 
 Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schweren Verlauf.
 
-Die folgenden Faktoren konnten identifiziert werden und sind gegebenfalls relevant für die Prädiktion, ob eine COVID-19 Infektion einen schweren Verlauf nimmt:
+
+**2.1.3 Geschlecht**
+
+
+![Abbildung 4: Geschlecht nach Gruppe](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%204_Countplot_Geschlecht.png)
+
+
+Tabelle 2: Geschlecht
+|Parameter | Severe | Mild
+|-----|-----|------|
+|M (%) | 60,8 |48,9|  
+| F (%) | 39,2 |51,1 |
+
+
+**Zusammenfassung:**
+* 14 von 23 (=60,8%) der Patienten in der Gruppe "Severe COVID-19" waren Männer.
+* 454 von 928 (=48,9%) In der Gruppe "Mild COVID-19" waren Männern, 51,1% Frauen
+
+**Interpretation:**
+
+Das **männliche Geschlecht** ist vermutlich ein Risikofaktor für einen schweren Verlauf.
 
 
 # Zusammenfassung/Einordnung
@@ -97,3 +117,6 @@ Diese Datensätze könnten in Bezug zu weiteren klinischen Studien (https://www.
 Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
 
 https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
+
+#Quellen
+- Seaborn: https://seaborn.pydata.org/tutorial/data_structure.html
