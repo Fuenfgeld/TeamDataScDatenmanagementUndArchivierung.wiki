@@ -132,7 +132,7 @@ Es wurden folgende Spalten eingefügt:
 
 
 **Zusammenfassung:**
-* Es zeigt sich, dass das Merkmal Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
+* Es zeigt sich, dass die Merkmale Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
 * Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit dem Verlauf.
 * Interessanterweise korreliert das Merkmal "Verstorben (DEATHYEAR vor 2021, also verstorben im Laufe der Studie" sehr stark negativ mit dem Verlauf.
 
@@ -172,19 +172,18 @@ Es wurden folgende Spalten eingefügt:
 |1 |Ja| 
 
 
-
-![Abbildung 5](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.web.png)
+![Abbildung 7](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%207_Klinik.png)
 
 
 **Zusammenfassung:**
-* Es zeigt sich, dass das Merkmal Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
-* Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit dem Verlauf.
-* Interessanterweise korreliert das Merkmal "Verstorben (DEATHYEAR vor 2021, also verstorben im Laufe der Studie" sehr stark negativ mit dem Verlauf.
+* Es zeigt sich, dass die Merkmale Fieber und Sauerstoffgabe häufiger sind in der Studiengruppe, allerdings ist der Geschmacksverlust häufiger in der Kontrollgruppe. 
+* Eine Korrelationsanalyse ergibt dementsprechend eine positive Korrelation für Fieber und Sauerstoffgabe mit dem Verlauf, während der Geschmacksverlust negativ mit der Erkrankungsschwere korreliert.
 
 **Interpretation:**
 
-* Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht sind vermutlich Risikofaktoren für einen schweren Verlauf, wenn auch die Gewichtung (relatives Risk Ratio) und die statistische Signifikanz nicht berechnet wurden.
+* Fieber und Sauerstoffgabe ist häufiger bei schweren Verläufen, Geschmacksverlust seltener.
 * Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
+* Anzumerken ist, dass es natürlich aufgrund der Intubation zwangsweise zu einer Beatmung und somit meistens Sauerstoffgabe kommt. Hier liegt eine potentielle Fehlerquelle. Es bleibt auszuwerten, ob die Maßnahme "Sauerstoffgabe" zeitlich vor der Intubation bei den Patienten codiert wurde, damit eine prädiktive Aussage möglich ist.
 
 
 # Zusammenfassung/Einordnung
