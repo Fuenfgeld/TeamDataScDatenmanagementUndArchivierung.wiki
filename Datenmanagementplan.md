@@ -8,8 +8,8 @@
 | Projektbeschreibung und Datensatzbeschreibung | Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren. |
 | Projektlaufzeit (Beginn/Ende) | 04-01-2021 - 12-02-2021 |
 | Forschungsförderer und –Programm bzw. Eigenfinanzierung  | Projekt wird im Rahmen des BIDS erstellt|
-| Projektleiter ICON | Andreas Bucher, Abel Hodelin-Hernandez, Oliver Hoelsken  |
-| Studienleiter (PI) | Andreas Bucher, Abel Hodelin-Hernandez, Oliver Hoelsken |
+| Projektleiter ICON | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken  |
+| Studienleiter (PI) | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken |
 | Zuständige Ethikkommission | NA |
 | Relevante Policies | NA |
 | Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant |
@@ -19,7 +19,7 @@
 ## 2. Verantwortlichkeiten (Kontaktdaten)
 | Rolle | Name / Kontakdaten | Kommentar |
 | ------------- | ------------- | ------- |
-| Forscher  | Abel Hodelin-Hernandez, Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
+| Forscher  | Abel Hodelin-Hernandez (https://orcid.org/0000-0002-4295-9899), Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
 | DIZ, optional  | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten   | |
 | Externe Partner | ||
 
@@ -41,19 +41,23 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
   - Oliver Hoelsken
   - Andreas Bucher
 
-### 3.3. FAIR Kriterien 
-* Findable: [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)
-- Accessible
-  - Rohen Daten: alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengans
-  - Verarbeitete Daten: 
+### 3.3. Um die FAIR-Kriterien zu erhalten sind die Daten im GitHub-Repositorium organisiert. 
+- **Findable**: Die Versionverwaltung von GitHub unsres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig die Dokumentation mittels Wiki beschreibt die Daten und Metadaten. Die Findung solche Information ist auch im Wiki verlinkt zusammen mit Quellcode und Schemata.
+- **Accessible**: Sowohl Google Drive als auch GitHub nutzen eine https Protokoll und damit sind die Daten sicher aufbewahren. 
+  - Rohen Daten (Google Drive): alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengangs
+  - Verarbeitete Daten und Quellcode (Google Drive): Forscher des Projekts 
      - Abel Hodelin Hernandez
      - Oliver Hoelsken
      - Andreas Bucher
+  - Metadaten und Dokumentation (GitHub): Alle mit Internetzugang, da das ist ein Public Repositorium.
+  
+  Um dieses Analysis durchzuführen benötigt man eine Google Konto und die weitere [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
 
-* Interoperable 
+- **Interoperable**: 
   - Die ursprüngliche Daten sind in comma-separated value (CSV)  Dateiformat.
   - Das Data Warehouse ist eine SQLite-Datenbank (SQL)
-* Re-Usable 
+
+- **Re-Usable** 
 
 Dokumentation der ETL Strecke: [ETL Strecke](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
 
