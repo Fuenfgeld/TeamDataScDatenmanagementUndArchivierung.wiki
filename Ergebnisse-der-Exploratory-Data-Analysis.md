@@ -191,6 +191,14 @@ Es wurde gezielt nach der
 1. **Glomerulären Filtrationsrate (GFR)** als Surrogat-Marker für die **Nierenfunktion** und nach dem
 2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung**.
 
+Die folgenden Spalten wurden ergänzt:
+
+|LOINC-CODE|Messung|Abkürzung|
+|-|-|-|
+|33914-3|	Glomerular filtration rate/1.73 sq M.predicted|GFR|
+|731-0	| Lymphocytes [#/volume] in Blood by Automated count||
+|751-8	| Neutrophils [#/volume] in Blood by Automated count||
+| - |Lymphozyten / Neutrophilen Verhältnis |LNR|
 
 
 
