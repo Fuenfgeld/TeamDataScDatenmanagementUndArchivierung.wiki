@@ -144,6 +144,49 @@ Es wurden folgende Spalten eingefügt:
 ![](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%206_Verstorben.png)
 
 
+### 2.2 Symptome/Maßnahmen 
+
+Es wurde gezielt nach **Fieber/FEVER**, **Sauerstoffgabe/Oxygen administration by mask** und **Geschmacksverlust/Loss of taste" gesucht (Abbildung 7 A-C und B). Darüberhinaus wurde eine Korrelationsmatrix erstellt (Abbildung 7 D).
+
+Es wurden folgende Spalten eingefügt:
+
+1. FEVER
+
+|Wert|Beschreibung|
+|-|-|
+|0 |Nein|
+|1 |Ja| 
+
+2. O2ADM: Oxygen administration by mask (procedure)
+
+|Wert|Beschreibung|
+|-|-|
+|0 |Nein|
+|1 |Ja| 
+
+3. LOSS_TASTE: Loss of taste
+
+|Wert|Beschreibung|
+|-|-|
+|0 |Nein|
+|1 |Ja| 
+
+
+
+![Abbildung 5](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%205_Vorerkrankungen%20und%20Patientencharakteristika.web.png)
+
+
+**Zusammenfassung:**
+* Es zeigt sich, dass das Merkmal Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht häufiger in den Studiengruppe vertreten ist als in der Kontrollgruppe.
+* Eine Korrelationsanalyse ergibt eine schwach positive Korrelation für diese Parameter mit dem Verlauf.
+* Interessanterweise korreliert das Merkmal "Verstorben (DEATHYEAR vor 2021, also verstorben im Laufe der Studie" sehr stark negativ mit dem Verlauf.
+
+**Interpretation:**
+
+* Übergewicht, Koronare Herzerkrankung, race=black und das männliche Geschlecht sind vermutlich Risikofaktoren für einen schweren Verlauf, wenn auch die Gewichtung (relatives Risk Ratio) und die statistische Signifikanz nicht berechnet wurden.
+* Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
+
+
 # Zusammenfassung/Einordnung
 
 Diese Datensätze könnten in Bezug zu weiteren klinischen Studien (https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html) gesetzt werden.
