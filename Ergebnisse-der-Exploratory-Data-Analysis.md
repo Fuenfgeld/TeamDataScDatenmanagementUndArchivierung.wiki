@@ -39,6 +39,7 @@ Die grundlegende Beobachtung ist, dass einige COVID-19 Erkrankungen schwer verla
 ![Abbildung 1](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%201_Ein-%20und%20Ausschlusskriterien.v2.png)
 
 ## 2. Risikofaktorenanalyse
+![Risikofaktoranalyse](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abbildung%202_Risikofaktorenanalyse.png)
 
 ### 2.1 Patientenbezogene Risikofaktoren
 
