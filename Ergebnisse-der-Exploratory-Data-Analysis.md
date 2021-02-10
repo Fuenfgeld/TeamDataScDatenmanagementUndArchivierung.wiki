@@ -60,6 +60,11 @@ Min |       22 | 1
 75% Q |    83.5 | 61
 Max |      104 | 111
 
+_**Tabelle: Alter Statistischer Test**_
+|Parameter| Test| P-Wert | Interpretation
+|-----|-----|------|---|
+|Alter | tandard independent 2 sample t-test | 4.668598376174012e-06 | statistisch signifikant
+
 **Zusammenfassung:**
 * Das Durchschnittsalter der Patienten in der Gruppe "Severe COVID-19" war 65 Jahre
 * Das Durchschnittsalter der Patienten in der Gruppe "Mild COVID-19" war 41 Jahre
@@ -247,7 +252,7 @@ max      | 9.8  | 7.4
 
 mean=Arithmetisches Mittel, std=Standardabweichung, min=kleinster Wert, max=größter Wert. Prozentangaben beziehen sich auf das IQR. Pandas Dokumentation [hier](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html). 
 
-_**Tabelle 5: Labor Statistische Tests**_
+_**Tabelle 5: Laborparameter Statistische Tests**_
 |Parameter| Test| P-Wert | Interpretation
 |-----|-----|------|---|
 GFR | standard independent 2 sample t-test | 0.4997317622557662 | Nicht signifikant
