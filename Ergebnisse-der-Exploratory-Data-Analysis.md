@@ -188,8 +188,8 @@ Es wurden folgende Spalten eingefügt:
 ### 2.3 Labor
 
 Es wurde gezielt nach der 
-1. **Glomerulären Filtrationsrate (GFR)** als Surrogat-Marker für die **Nierenfunktion** und nach dem
-2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung**.
+1. **Glomerulären Filtrationsrate (GFR)** als Surrogat-Marker für die **Nierenfunktion** (Abbildung 8 A) und nach dem
+2. **Verhältnis** von **Neutrophilen Granulozyten** zu **Lymphozyten (NLR)** im Differentialblutbild (Studie kann [hier](https://www.springermedizin.de/covid-19/predictive-values-of-neutrophil-to-lymphocyte-ratio-on-disease-s/18590612) abgerufen werden.) als Surrogat-Marker für das Vorliegen bzw. Ausmaß der **Entzündung** (Abbildung 8 B). Die Korrelationsanalyse ist in Abbildung 8 C dargestellt.
 
 Die folgenden Spalten wurden ergänzt:
 
@@ -200,20 +200,91 @@ Die folgenden Spalten wurden ergänzt:
 |751-8	| Neutrophils [#/volume] in Blood by Automated count||
 | - |Neutrophilen/Lymphozyten Verhältnis   |NLR|
 
+Abbildung 8A:
+
+![Abbildung 8a](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abb.%208a_GFR.png)
+
+Abbildung 8B: 
+
+![Abbildung 8b](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abb.%208b_NLR.png)
+
+Abbildung 8C:
+
+![Abbildung 8c](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Abb.%208c_LAB_CORR%20MATRIX.png)
+
+**Deskriptive Statistik**
+
+_**Tabelle 3: Labor GFR**_
+|Parameter | Severe | Mild
+|-----|-----|------|
+N |    23 | 117
+mean |      108.9 | 103.4
+std    |   36.2 | 35.4
+min     |   6.9  | 5.2
+25%      | 91.6| 84.3
+50%       |99.4 | 107.2
+75%      |140.5 | 128.1
+max      | 158.5  | 159.5
+
+_**Tabelle 4: Labor NLR**_
+|Parameter | Severe | Mild
+|-----|-----|------|
+N |    23 | 117
+mean    |   5.2 | 2.6
+std     | 2  | 0.8
+min     |   1.8 | 1.3
+25%      | 2.8 | 2
+50%       |5 | 2.6
+75%      |6 | 3.1
+max      | 9.8  | 7.4
+
+mean=Arithmetisches Mittel, std=Standardabweichung, min=kleinster Wert, max=größter Wert. Prozentangaben beziehen sich auf das IQR. Pandas Dokumentation [hier](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html). 
+
+**Zusammenfassung:**
+* Es zeigt sich, dass die Merkmale Fieber und Sauerstoffgabe häufiger sind in der Studiengruppe, allerdings ist der Geschmacksverlust häufiger in der Kontrollgruppe. 
+* Eine Korrelationsanalyse ergibt dementsprechend eine positive Korrelation für Fieber und Sauerstoffgabe mit dem Verlauf, während der Geschmacksverlust negativ mit der Erkrankungsschwere korreliert.
+
+**Interpretation:**
+
+* Fieber und Sauerstoffgabe ist häufiger bei schweren Verläufen, Geschmacksverlust seltener.
+* Schwer an COVID-19 erkrankte Patienten versterben häufiger als mild erkrankte (Abbildung 6):
+* Anzumerken ist, dass es natürlich aufgrund der Intubation zwangsweise zu einer Beatmung und somit meistens Sauerstoffgabe kommt. Hier liegt eine potentielle Fehlerquelle. Es bleibt auszuwerten, ob die Maßnahme "Sauerstoffgabe" zeitlich vor der Intubation bei den Patienten codiert wurde, damit eine prädiktive Aussage möglich ist.
 
 
 # Zusammenfassung/Einordnung
 
-* Vor allem eine zeitliche Einordnung sollte erfolgen.
-* Machine Learning könnte verwendet werden, um klinische Entscheidungs-Bäume/Algorithmen zu erstellen.
+* Es konnte eine Korrelation zwischen verschiedenen Risikofaktoren und einem schweren COVID-19 Verlauf identifiziert werden. Dabei haben wir zwischen **patientenbezogenen**, **klinischen** und **Laborparametern** differenziert.
+* Vor allem eine zeitliche Anordnung der Daten sollte erfolgen.
+* Maschine Learning könnte verwendet werden, um klinische Entscheidungs-Bäume/Algorithmen zu erstellen.
 * Ein Problem ist die kleine Gruppengröße der schwer erkrankten Patienten, die Fallzahl sollte erhöht werden.
 
-Diese Datensätze könnten in Bezug zu weiteren klinischen Studien (https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html) gesetzt werden.
-
 # Hinweise
-Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
+
+* Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
 
 https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
 
-#Quellen
-- Seaborn: https://seaborn.pydata.org/tutorial/data_structure.html
+* Diese Datensätze könnten potenziell in Bezug zu weiteren klinischen COVID-19 Studien gesetzt werden. Eine Sammlung findet sich unter folgendem Link:
+
+https://www.rki.de/DE/Content/InfAZ/N/Neuartiges_Coronavirus/Therapie/klin_Studien_Tab.html
+
+
+# Quellen
+
+1. [Seaborn (Tutorial)](https://seaborn.pydata.org/tutorial/data_structure.html)
+2. [pandas](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.describe.html)das: 
+3. [t Test using scipy](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
+4. [t Test auf Wikipedia] (https://en.wikipedia.org/wiki/Welch%27s_t-test)
+
+# Versionen
+
+|Bibliothek|Version|
+|-|-|
+| pandas |1.1.5|
+| numpy |1.19.5|
+| sqlite3 |2.6.0|
+| matplotlib |3.2.2|
+| seaborn |0.11.1|
+| scipy | 1.4.1|
+| google|2.0.3|
+| dexplot | 0.1.4 |
