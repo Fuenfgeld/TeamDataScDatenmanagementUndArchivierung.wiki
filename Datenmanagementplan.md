@@ -19,7 +19,7 @@
 ## 2. Verantwortlichkeiten (Kontaktdaten)
 | Rolle | Name / Kontakdaten | Kommentar |
 | ------------- | ------------- | ------- |
-| Forscher  | Abel Hodelin-Hernandez (https://orcid.org/0000-0002-4295-9899), Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
+| Forscher  |Abel Hodelin Hernandez (https://orcid.org/0000-0002-4295-9899), Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
 | DIZ, optional  | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten   | |
 | Externe Partner | ||
 
@@ -28,14 +28,10 @@
 |  |  |
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea/wiki) |
+|Beschreibung der ETL-Strecke und Erstellung des Data Warehouse| https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation|
+|Beschreibung des Data Warehouse |https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung|
 
-Hier eine Kurzbeschreibung der Datenbank:
-https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank,-Views-und-Schema-der-Datenbank
 
-Die Beschreibung des Data Warehouse findet sich hier: 
-https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung
-
-Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
 
 ### 3.2. Datenspeicherung- und Datenzugriff
 * Speicherung: Filehosting-Dienst des Unternehmens Google LLC Google Drive 
