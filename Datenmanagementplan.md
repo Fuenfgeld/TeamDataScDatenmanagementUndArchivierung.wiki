@@ -29,7 +29,11 @@
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea/wiki) |
 
+Hier eine Kurzbeschreibung der Datenbank:
 https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank,-Views-und-Schema-der-Datenbank
+
+Die Beschreibung des Data Warehouse findet sich hier: 
+https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung
 
 Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
 
