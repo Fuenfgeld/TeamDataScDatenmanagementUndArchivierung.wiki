@@ -2,6 +2,8 @@
 
 Die Dokumentation der Versionen genutzter Pakete und Hash-Summen in der System-Umgebung werden für einen Zeitraum von mindestens **zehn Jahren** archiviert, sodass die genaue Konfiguration der Pakete wiederhergestellt werden kann. Zusätzlich werden die Skripts, Datei des Data Warehouse und Abbildungen in Google Drive gespeichert. Damit werde die Reproduzierbarkeit und Umsetzung der FAIR Kriterien geschaffen.
 
+Zusätzlich erfolgt eine Speicherung in der Cloud der Charité - Universitätsmedizin Berlin. Nur die Autoren haben Zugang. Auf Anfrage kann Zugang erteilt werden.
+
 ## Übersicht GitHub Repository
 
 Link: [TeamDataSc](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)
@@ -37,6 +39,11 @@ Dateien alphabethisch sortiert.
 |[Projektoutline Prädiktionsanalyse COVID 19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Projektoutline-Pr%C3%A4diktionsanalyse-COVID-19)|GitHub|Wiki| Outline des Projekts |
 |[System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)|GitHub|Wiki|Beschreibung der System Umgebung|
 
+## Geplante Publikation 
+
+Eine Publikation mit Erstellung eines doi wird vorbereitet, ein entsprechendes Dataverse wird vorbereitet:
+
+[https://dataverse.harvard.edu/dataverse/PRECOV](https://dataverse.harvard.edu/dataverse/PRECOV)
 
 
 Dieses Archivierungskonzept wurde mit Hilfe der folgenden Quellen erstellt:
