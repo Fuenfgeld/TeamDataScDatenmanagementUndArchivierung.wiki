@@ -32,3 +32,6 @@ Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Dat
 
 Die ausführliche Beschreibung finden Sie hier: 
 https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung
+
+Eine Beschreibung der genutzten CSV Dateien finden Sie hier: 
+https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Benutzte-CSV-Dateien
