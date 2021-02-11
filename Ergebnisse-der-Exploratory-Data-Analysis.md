@@ -1,12 +1,12 @@
 # Hinweise
 
-* Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
+Diese EDA beruht auf synthetisch generierten Datensätzen von Allergie und COVID-19 Patienten, die aus einer Datenbank abgerufen werden können. Die Extraktion und Transformation sind separat beschrieben und dokumentiert und können unter folgendem Link abgerufen werden:
 
-https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb
+[ETL](https://colab.research.google.com/github/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb)
 
 Der Code zur EDA kann unter folgendem Link abgerufen werden:
 
-
+[EDA](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 # Zentrale Forschungsfrage
 Die zentrale Forschungsfrage des Projektes PREDICT COVID-19 ist es, Faktoren zu identifizieren, die mit einem schweren Verlauf der COVID-19 Erkrankung korrelieren. Dies könnte entscheidend bei der Einschätzung helfen, welche Patienten gefährdet für einen schweren Verlauf sind (Risikogruppen). Darüber hinaus sollen klinische und Laborparameter identifiziert werden, die mit einem schweren Verlauf korrelieren, um frühzeitig handeln zu können und die betroffenen Patienten einer Intensivtherapie zuzuführen.
