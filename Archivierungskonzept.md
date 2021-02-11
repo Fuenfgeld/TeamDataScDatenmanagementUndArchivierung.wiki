@@ -2,7 +2,7 @@
 
 Die Dokumentation der Versionen genutzter Pakete und Hash-Summen in der System-Umgebung werden für einen Zeitraum von mindestens **zehn Jahren** archiviert, sodass die genaue Konfiguration der Pakete wiederhergestellt werden kann. Zusätzlich werden die Skripts, Datei des Data Warehouse und Abbildungen in Google Drive gespeichert. Damit werde die Reproduzierbarkeit und Umsetzung der FAIR Kriterien geschaffen.
 
-Zusätzlich erfolgt eine Speicherung in der Cloud der Charité - Universitätsmedizin Berlin. Nur die Autoren haben Zugang. Auf Anfrage kann Zugang erteilt werden.
+Zusätzlich erfolgt eine Speicherung aller oben genannten Dateien in der Cloud der Charité - Universitätsmedizin Berlin. Nur die Autoren haben Zugang.
 
 ## Übersicht GitHub Repository
 
