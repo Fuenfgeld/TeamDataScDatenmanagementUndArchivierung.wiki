@@ -12,7 +12,7 @@
 | Studienleiter (PI) | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken |
 | Zuständige Ethikkommission | NA |
 | Relevante Policies | NA |
-| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant. Es ist geplant einen Dataverse auf https://dataverse.org/ zu erstellen |
+| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant. Es ist bereits ein noch unpubliziertes Dataverse erstellt worden auf https://dataverse.org/ |
 | Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) ||
 | Datum der Erstellung/Änderung DMP, Version  | 17-01-2021, Version 1.0 |
 
@@ -85,7 +85,8 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
 | GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
 | Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
-| Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 || [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)
+| Harvard Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 || [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)
+| Harvard Dataverse | Dataset (DRAFT), unpublished  | cov_alle (doi:10.7910/DVN/ZHM8AQ) | .db | 11.02.2021 | | [[7]](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHM8AQ&version=DRAFT) 
 
 ### 3.5. Data Sharing 
 Ist nicht vorgesehen. 
