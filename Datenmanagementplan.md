@@ -5,23 +5,23 @@
 | Projekt ID | XX  |
 | Projektname  | PREDICT-COVID-19 |
 | Projektitel | Prädiktion des Krankheitsverlaufes bei COVID-19 |
-| Projektbeschreibung und Datensatzbeschreibung | Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren. |
+| Projektbeschreibung und Datensatzbeschreibung | Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren. Außerdem kann es dazu dienen, die Priorität bei Vakzinierungen festzulegen. |
 | Projektlaufzeit (Beginn/Ende) | 04-01-2021 - 15-02-2021 |
 | Forschungsförderer und –Programm bzw. Eigenfinanzierung  | Projekt wird im Rahmen des BIDS erstellt|
 | Projektleiter ICON | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken  |
 | Studienleiter (PI) | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken |
 | Zuständige Ethikkommission | NA |
 | Relevante Policies | NA |
-| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant |
+| Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant. Es ist geplant einen Dataverse auf https://dataverse.org/ zu erstellen |
 | Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) ||
 | Datum der Erstellung/Änderung DMP, Version  | 17-01-2021, Version 1.0 |
 
 ## 2. Verantwortlichkeiten (Kontaktdaten)
-| Rolle | Name / Kontakdaten | Kommentar |
+| Rolle | Name / Kontaktdaten | Kommentar |
 | ------------- | ------------- | ------- |
 | Forscher  |Abel Hodelin Hernandez (https://orcid.org/0000-0002-4295-9899), Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
 | DIZ, optional  | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten   | |
-| Externe Partner | ||
+
 
 ## 3. Datenmanagement
 Die Prozesse des Datenmanagements folgen den **FAIR-Kriterien**: 
