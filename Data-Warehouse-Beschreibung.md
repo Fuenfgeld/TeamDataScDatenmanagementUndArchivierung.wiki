@@ -99,7 +99,7 @@ Die Faktentabellen verwalten die Daten und enthalten Kenn- oder Ergebniszahlen w
 |:old_key: | STUDY_ID | INTEGER | `false` | Foreign Key zu dimStudy. |
 | | AGE | INTEGER | `false` | Alter. |
 | | DATE | DATE (`yyyy-MM-dd'T'HH:mm'Z'`) | `true` | Datum der Analyse. |
-| | LOINC | VARCHAR | `true` | Foreign Key zu dimLoinc )(LOINC-CODE)|
+| | LOINC | VARCHAR | `true` | Foreign Key zu dimLoinc (LOINC-CODE)|
 | | VALUE | VARCHAR | `true` | Wert der Analyse. |
 | | UNITS | VARCHAR | `false` | Einheiten. |
 
