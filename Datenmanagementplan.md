@@ -24,6 +24,12 @@
 | Externe Partner | ||
 
 ## 3. Datenmanagement
+Die Prozesse des Datenmanagements folgen den **FAIR-Kriterien**: 
+- **Findable**: Die Versionsverwaltung von GitHub unseres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig beschreibt die Dokumentation mittels Wiki die Daten und Metadaten. Das Auffinden solcher Information ist durch das Wiki zusammen mit Quellcode und Schemata unterstützt.
+- **Accessible**: Sowohl Google Drive als auch GitHub nutzen ein https Protokoll somit sind die Daten sicher aufbewahren. 
+- **Interoperable**: Die Plattform dieses Projekts ist Google Colaboratory kurz "Colab".
+- **Re-Usable**: Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert.
+
 ### 3.1. Datenerhebung
 |  |  |
 | ----- | --- |
@@ -36,7 +42,7 @@
 ### 3.2. Datenspeicherung- und Datenzugriff
 * Speicherung: Filehosting-Dienst des Unternehmens Google LLC Google Drive 
 * Datensicherheit: Sicherheit des Anbieters (Google LLC)
-* Back-Up: Lokale Kopie der rohen Daten im Rechner der Forscher dieses Projekts. Außerm zentrale Speicherung in der Cloud der Charité - Universitätsmedizin Berlin. 
+* Back-Up: Lokale Kopie der rohen Daten im Rechner der Forscher dieses Projekts. Außerdem zentrale Speicherung in der Cloud der Charité - Universitätsmedizin Berlin. 
 
 - Wer hat wann Zugang zu den Daten
   - Abel Hodelin Hernandez
@@ -44,8 +50,6 @@
   - Andreas Bucher
 
 ### 3.3. Um die FAIR-Kriterien zu erhalten sind die Daten und Dokumentation des Projekts im GitHub-Repositorium organisiert. 
-- **Findable**: Die Versionverwaltung von GitHub unsres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig die Dokumentation mittels Wiki beschreibt die Daten und Metadaten. Die Findung solche Information ist auch im Wiki verlinkt zusammen mit Quellcode und Schemata.
-- **Accessible**: Sowohl Google Drive als auch GitHub nutzen eine https Protokoll und damit sind die Daten sicher aufbewahren. 
   - Rohen Daten (Google Drive): alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengangs
   - Verarbeitete Daten und Quellcode (Google Drive): Forscher des Projekts 
      - Abel Hodelin Hernandez
@@ -53,14 +57,14 @@
      - Andreas Bucher
   - Metadaten und Dokumentation (GitHub): Alle mit Internetzugang, da das ist ein Public Repositorium.
   
-  Um dieses Analysis durchzuführen benötigt man eine Google Konto und die weitere [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
+Um dieses Analysis durchzuführen benötigt man eine Google Konto und die weitere [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
 
-- **Interoperable**: Die benutzte Plattform dieses Projekts ist Google Colaboratory kurz "Colab". Diese interaktive Umgebung, die als Colab-Notebook bezeichnet wird, ermöglicht das Schreiben, Ausführen und Dokumentation von Python-Skripten. Dank der Arbeit mit Python benötigt man keine extra Umgebung für die Arbeit mit Datenbanken/SQL, da eine eingebaute SQLite Umgebung implementiert ist, sodass keiner externe Server für das Data Warehouse benötigt wird. Die verwendeten Codes in dem Data Warehouse sind in [Data Warehouse Beschreibung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung) dokumentiert.
+Die benutzte Plattform dieses Projekts ist Google Colaboratory kurz "Colab". Diese interaktive Umgebung, die als Colab-Notebook bezeichnet wird, ermöglicht das Schreiben, Ausführen und Dokumentation von Python-Skripten. Dank der Arbeit mit Python benötigt man keine extra Umgebung für die Arbeit mit Datenbanken/SQL, da eine eingebaute SQLite Umgebung implementiert ist, sodass keiner externe Server für das Data Warehouse benötigt wird. Die verwendeten Codes in dem Data Warehouse sind in [Data Warehouse Beschreibung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung) dokumentiert.
   - Python als Skript-Sprache
   - Die ursprüngliche Daten sind in comma-separated value (CSV)  Dateiformat.
   - Das Data Warehouse ist eine SQLite-Datenbank (SQL)
 
-- **Re-Usable**: Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert. Alle Schritten und Bausteine sind im [Wiki](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki) dokumentiert, um die Nutzung für die Öffentlichkeit zu unterstützen.
+Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert. Alle Schritten und Bausteine sind im [Wiki](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki) dokumentiert, um die Nutzung für die Öffentlichkeit zu unterstützen.
   - ETL Strecke: 
     - [Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
     - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb)
@@ -84,6 +88,7 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 
 
 ### 3.5. Data Sharing 
+Ist nicht vorgesehen. 
 
 ### 3.6. System Umgebung
 [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
