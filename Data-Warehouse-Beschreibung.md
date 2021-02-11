@@ -1,7 +1,3 @@
-# Schema des Data Warehouses
-
-![projekt_covid_allergy_schema](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
-
 # Tabellen und Views in Data Warehouse
 
 Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Datenmodell. Diese bestehet aus Dimensionstabellen, Faktentabellen und Views.
@@ -192,3 +188,7 @@ Die Views dienen die Erleichterung der Data Analysis, sodass die `joins` in den 
 |SNOMED|VARCHAR|
 |DESCRIPION|VARCHAR|
 |STUDY | VARCHAR |
+
+# Schema des Data Warehouses
+
+![projekt_covid_allergy_schema](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
