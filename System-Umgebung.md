@@ -53,3 +53,4 @@
 | seaborn |0.11.1|
 | scipy | 1.4.1|
 | google|2.0.3|
+| dexplot|0.1.4|
