@@ -31,3 +31,4 @@ Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Dat
 ### v_procedures
 
 Die ausführliche Beschreibung finden Sie hier: 
+https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung
