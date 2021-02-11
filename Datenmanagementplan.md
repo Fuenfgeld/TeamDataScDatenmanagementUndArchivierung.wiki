@@ -75,7 +75,7 @@ Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript
     - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 ### 3.4. Datendokumentation und Metadaten erstellen 
-Die Vergabe eines DOIs als persistenter Identifier entsteht währen der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotier für eine Veröffentlichung. Hierfür ist bereits ein Demo-Projekt auf der Plattform Dataverse erstellt worden.
+Die Vergabe eines DOIs als persistenter Identifier entsteht während der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotiert für eine Veröffentlichung. Hierfür ist bereits ein dataverse auf der Plattform Dataverse erstellt worden (s. Tabelle).
 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
 | Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Version | Link
@@ -85,7 +85,7 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
 | GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
 | Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
-
+| Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 || [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)
 
 ### 3.5. Data Sharing 
 Ist nicht vorgesehen. 
