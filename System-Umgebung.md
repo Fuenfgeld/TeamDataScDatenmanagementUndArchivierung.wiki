@@ -42,7 +42,7 @@
 |condition.csv|8446863690955095255|
 |procedure.csv|-7480254982461391402|
 
-## [PreliminaryAnalysis.ipynb]()
+## [PREDICT_COVID_19_EDA.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 |Bibliothek|Version|
 |-|-|
