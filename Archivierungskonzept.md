@@ -2,7 +2,9 @@
 
 Die Dokumentation der Versionen genutzter Pakete und Hash-Summen in der System-Umgebung werden für einen Zeitraum von mindestens **zehn Jahren** archiviert, sodass die genaue Konfiguration der Pakete wiederhergestellt werden kann. Zusätzlich werden die Skripts, Datei des Data Warehouse und Abbildungen in Google Drive gespeichert. Damit werde die Reproduzierbarkeit und Umsetzung der FAIR Kriterien geschaffen.
 
-Zusätzlich erfolgt eine Speicherung aller oben genannten Dateien in der Cloud der Charité - Universitätsmedizin Berlin. Nur die Autoren haben Zugang.
+Zusätzlich erfolgt eine Speicherung aller oben genannten Dateien in der Cloud der Charité - Universitätsmedizin Berlin. Nur die Autoren haben Zugang unter dem folgenden Link:
+
+[https://charitede-my.sharepoint.com/:f:/r/personal/oliver_hoelsken_charite_de/Documents/PREDICT_COVID19?csf=1&web=1&e=KFS34V](https://charitede-my.sharepoint.com/:f:/r/personal/oliver_hoelsken_charite_de/Documents/PREDICT_COVID19?csf=1&web=1&e=KFS34V)
 
 ## Übersicht GitHub Repository
 
