@@ -41,7 +41,7 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
   - Oliver Hoelsken
   - Andreas Bucher
 
-### 3.3. Um die FAIR-Kriterien zu erhalten sind die Daten im GitHub-Repositorium organisiert. 
+### 3.3. Um die FAIR-Kriterien zu erhalten sind die Daten und Dokumentation des Projekts im GitHub-Repositorium organisiert. 
 - **Findable**: Die Versionverwaltung von GitHub unsres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig die Dokumentation mittels Wiki beschreibt die Daten und Metadaten. Die Findung solche Information ist auch im Wiki verlinkt zusammen mit Quellcode und Schemata.
 - **Accessible**: Sowohl Google Drive als auch GitHub nutzen eine https Protokoll und damit sind die Daten sicher aufbewahren. 
   - Rohen Daten (Google Drive): alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengangs
@@ -53,17 +53,20 @@ Hierzu sei auf diese Seite verwiesen: [ETL](https://github.com/Fuenfgeld/TeamDat
   
   Um dieses Analysis durchzuführen benötigt man eine Google Konto und die weitere [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
 
-- **Interoperable**: 
+- **Interoperable**: Die benutzte Plattform dieses Projekts ist Google Colaboratory kurz "Colab". Diese interaktive Umgebung, die als Colab-Notebook bezeichnet wird, ermöglicht das Schreiben, Ausführen und Dokumentation von Python-Skripten. Dank der Arbeit mit Python benötigt man keine extra Umgebung für die Arbeit mit Datenbanken/SQL, da eine eingebaute SQLite Umgebung implementiert ist, sodass keiner externe Server für das Data Warehouse benötigt wird. Die verwendeten Codes in dem Data Warehouse sind in [Data Warehouse Beschreibung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung) dokumentiert.
+  - Python als Skript-Sprache
   - Die ursprüngliche Daten sind in comma-separated value (CSV)  Dateiformat.
   - Das Data Warehouse ist eine SQLite-Datenbank (SQL)
 
-- **Re-Usable** 
+- **Re-Usable**: Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert. Alle Schritten und Bausteine sind im [Wiki](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki) dokumentiert, um die Nutzung für die Öffentlichkeit zu unterstützen.
+  - ETL Strecke: 
+    - [Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
+    - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb)
 
-Dokumentation der ETL Strecke: [ETL Strecke](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
-
-Tabellen /Schema: [Data Warehouse](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung) 
-
-
+  - Data Warehouse: 
+     - [Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung)
+  - Daten Analyse
+    - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 ### 3.4. Datendokumentation und Metadaten erstellen 
 Die Vergabe eines DOIs als persistenter Identifier entsteht währen der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotier für eine Veröffentlichung. Hierfür ist bereits ein Demo-Projekt auf der Platform Dataverse erstellt worden (
@@ -75,7 +78,7 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | Colab-Book | Erstellung der ETL Strecke, Data Lake und Data Warehouse| COVID19_Allergy_ETL.ipynb | .ipynb |29.01.2021 ||[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) |
 | SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
 | GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
-| Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 || [[5]](https://colab.research.google.com/drive/1z1H2Goag1YIVga1fPDA3f8XwGSbGAmdA)
+| Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 
 ### 3.5. Data Sharing 
