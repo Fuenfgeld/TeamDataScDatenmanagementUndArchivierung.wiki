@@ -43,10 +43,15 @@ Dateien alphabethisch sortiert.
 
 ## Geplante Publikation 
 
-Eine Publikation mit Erstellung eines doi wird vorbereitet, ein entsprechendes Dataverse wird vorbereitet:
+* Eine Publikation mit Erstellung eines **DOI** wird vorbereitet, ein entsprechendes Dataverse wurde bereits erstellt:
 
 [https://dataverse.harvard.edu/dataverse/PRECOV](https://dataverse.harvard.edu/dataverse/PRECOV)
 
+* Das **Metadata-Format** von dataverse entspricht den Dublin-Core DCMI Metadata Terms:
+
+[https://guides.dataverse.org/en/latest/user/appendix.html](https://guides.dataverse.org/en/latest/user/appendix.html)
+
+## Quelle
 
 Dieses Archivierungskonzept wurde mit Hilfe der folgenden Quellen erstellt:
 1.  Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3:160018 doi: [10.1038/sdata.2016.18](https://www.nature.com/articles/sdata201618). (Open Access)
