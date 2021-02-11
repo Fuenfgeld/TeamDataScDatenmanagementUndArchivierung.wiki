@@ -71,7 +71,7 @@
     - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 ### 3.4. Datendokumentation und Metadaten erstellen 
-Die Vergabe eines DOIs als persistenter Identifier entsteht währen der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotier für eine Veröffentlichung. Hierfür ist bereits ein Demo-Projekt auf der Platform Dataverse erstellt worden (
+Die Vergabe eines DOIs als persistenter Identifier entsteht währen der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotier für eine Veröffentlichung. Hierfür ist bereits ein Demo-Projekt auf der Plattform Dataverse erstellt worden.
 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
 | Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Version | Link
