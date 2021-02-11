@@ -6,7 +6,7 @@
 
 Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Datenmodell. Diese bestehet aus Dimensionstabellen, Faktentabellen und Views.
  
-## Folgende Dimensions-Tabellen existiren im Data Warehouse 
+## Folgende Dimensions-Tabellen existieren im Data Warehouse 
 ### dimPatient
 ### dimCity
 ### dimEthnicity
@@ -18,13 +18,13 @@ Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Dat
 ### dimStudy
 ## Faktentabellen
 
-## Folgende Fakten-Tabellen existiren im Data Warehouse 
+## Folgende Fakten-Tabellen existieren im Data Warehouse 
 ### factCondition
 ### factObservation
 ### factProcedure
 ## Views
 
-## Folgende Views existiren im Data Warehouse 
+## Folgende Views existieren im Data Warehouse 
 ### v_patients
 ### v_conditions
 ### v_observations
