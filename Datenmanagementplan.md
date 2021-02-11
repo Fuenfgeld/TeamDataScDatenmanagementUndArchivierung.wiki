@@ -36,7 +36,7 @@
 ### 3.2. Datenspeicherung- und Datenzugriff
 * Speicherung: Filehosting-Dienst des Unternehmens Google LLC Google Drive 
 * Datensicherheit: Sicherheit des Anbieters (Google LLC)
-* Back-Up: Lokale Kopie der rohen Daten im Rechner der Forscher dieses Projekts. 
+* Back-Up: Lokale Kopie der rohen Daten im Rechner der Forscher dieses Projekts. Außerm zentrale Speicherung in der Cloud der Charité - Universitätsmedizin Berlin. 
 
 - Wer hat wann Zugang zu den Daten
   - Abel Hodelin Hernandez
