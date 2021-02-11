@@ -26,6 +26,16 @@ Dateien alphabethisch sortiert.
 |[PREDICT_COVID_19_EDA.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)|GitHub|ipynb| Explorative Daten Analyse |
 |[covid19_allergy_schema.sql](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql)|GitHub|sql| SQL-Schema des Data Warehouse|
 |[projekt_covid_allergy.png](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)|GitHub|png|Diagramm des Schema des Data Warehouse|
+|||||
+|[Archivierungskonzept](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Archivierungskonzept)|GitHub|Wiki| Dokumentation des Archivierungskonzepts |
+|[Benutzte CSV Dateien](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Benutzte-CSV-Dateien)|GitHub|Wiki|Beschreibung der CSV Dateien|
+|[Data Warehouse Beschreibung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung)|GitHub|Wiki|Dokumentation des Data Warehouse|
+|[Datenmanagementplan](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Datenmanagementplan)|GitHub|Wiki|Datenmanagementplan des Projekts|
+|[Datenschutz-Folgenabschätzung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Datenschutz-Folgenabsch%C3%A4tzung)|GitHub|Wiki|Datenschutz-Folgenabschätzung|
+|[Ergebnisse der Exploratory Data Analysis](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Ergebnisse-der-Exploratory-Data-Analysis)|GitHub|Wiki|Präsentation der Ergebnisse|
+|[ETL Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)|GitHub|Wiki| Dokumentation der ETL-Strecke |
+|[Projektoutline Prädiktionsanalyse COVID 19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Projektoutline-Pr%C3%A4diktionsanalyse-COVID-19)|GitHub|Wiki| Outline des Projekts |
+|[System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)|GitHub|Wiki|Beschreibung der System Umgebung|
 
 
 
