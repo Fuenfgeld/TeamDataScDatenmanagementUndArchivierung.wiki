@@ -8,7 +8,7 @@
 - Ausführungsort Docker Container auf Google Servern
   
 ### Versionen und Data Set
-- Skript Sprache: Python 3.6.9 ()
+- Skript Sprache: Python 3.6.9
 - Platform: Jupyter Notebook in Google Computer Engine-Back-End in Python 3
 - Data Set: Synthea<sup>TM</sup> Patient Generator
 
