@@ -46,6 +46,8 @@ Charakteristika des ursprünglichen Datensatzes
 | Patienten in der Studie | 1185|   
 | Getestet auf COVID-19 | 995|      
 | Positiver Test auf COVID-19 | 951|
+| Kontrollgruppe (Mild COVID-19) |928|
+| Stidiengruppe (Severe COVID-19) |23|
 
 
 ### 3.2. Datenspeicherung- und Datenzugriff
