@@ -88,37 +88,18 @@ Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript
 Die Vergabe eines DOIs als persistenter Identifier entsteht während der Veröffentlichung des Repositoriums. Der Datensatz wird nach Dublin Core annotiert für eine Veröffentlichung. Hierfür ist bereits ein dataverse auf der Plattform Dataverse erstellt worden (s. Tabelle).
 
 GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung)"
-| Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Version | Link
-| ----- | --- | --- | ---| --- | --- | --- | 
-| GitHub | Bild der Datenbank Schema | projekt_covid_allergy.png | .png |29.01.2021 || [[1]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)
-| Colab-Book | Erstellung der ETL Strecke, Data Lake und Data Warehouse| COVID19_Allergy_ETL.ipynb | .ipynb |29.01.2021 ||[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) |
-| SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 || [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
-| GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | || [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)
-| Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 || [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
-| Harvard Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 || [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)
-| Harvard Dataverse | Dataset (DRAFT), unpublished  | cov_alle.db (doi:10.7910/DVN/ZHM8AQ) | .db | 11.02.2021 | | [[7]](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHM8AQ&version=DRAFT) 
+| Quellsystem | Beschreibung |  Titel | Dateityp | Datum | Link |
+| ----- | --- | --- | ---| --- | --- | 
+| GitHub | Bild der Datenbank Schema | projekt_covid_allergy.png | .png |29.01.2021 | [[1]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/projekt_covid_allergy.png)|
+| Colab-Book | Erstellung der ETL Strecke, Data Lake und Data Warehouse| COVID19_Allergy_ETL.ipynb | .ipynb |29.01.2021 |[[2]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) |
+| SQL Statement | Schema der Datenbank [SQL Statement (SQLite)] | covid19_allergy_schema.sql | .sql |29.01.2021 | [[3]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/covid19_allergy_schema.sql) |
+| GitHub | CSV Wiki | CSV Dateien für die Erstellung der Datenbank | .git | | [[4]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/CSV-Dateien-f%C3%BCr-die-Erstellung-der-Datenbank)|
+| Colab-Book | Erstellung der Exploratoriven Datenanalyse | PREDICT COVID-19_EDA | .ipynb | 10.02.2021 | [[5]](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
+| Harvard Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 | [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)|
+| Harvard Dataverse | Dataset (DRAFT), unpublished  | cov_alle.db (doi:10.7910/DVN/ZHM8AQ) | .db | 11.02.2021 |  [[7]](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHM8AQ&version=DRAFT)| 
 
-Die Metadaten wurden für die Datenbank nach Dublin Core Initiative formatiert
-http://dublincore.org/
-
-`<dc:title>cov_alle.db</dc:title>
-<dc:creator>Team Data Sc</dc:creator>
-<dc:subject>Synthetic Patient Population Simulator</dc:subject>
-<dc:description>Database for the Team Data Sc in the Biomedical Informatics and Data Science (M.Sc.) online master program.</dc:description>
-<dc:publisher>Team Data Sc</dc:publisher>
-<dc:date>12.02.2021</dc:date>
-<dc:type>Database</dc:type>
-<dc:format>.db</dc:format>
-<dc:source>Synthetic Dataset</dc:source>
-<dc:rights>MIT License</dc:rights>`
-
-
-
-### 3.5. Data Sharing 
-Ist nicht vorgesehen. 
-
-### 3.6. System Umgebung
+### 3.5. System Umgebung
 [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
 
-### 3.7. Archivierung
+### 3.6. Archivierung
 Eine Beschreibung erfolgt im [Archivierungskonzept](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Archivierungskonzept)
