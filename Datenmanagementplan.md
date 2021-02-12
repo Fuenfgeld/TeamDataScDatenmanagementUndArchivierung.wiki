@@ -1,42 +1,42 @@
 ## 1. Administrative Details
 
-|   |  |
+| Titel | Beschreibung  |
 | ------------- | ------------- |
-| Projekt ID | XX  |
 | Projektname  | PREDICT-COVID-19 |
-| Projektitel | Prädiktion des Krankheitsverlaufes bei COVID-19 |
+| Projekttitel | Prädiktion des Krankheitsverlaufes bei COVID-19 |
 | Projektbeschreibung und Datensatzbeschreibung | Die Erkrankungsschwere bei COVID-19 ist schwierig vorherzusagen. Eine prädiktives Modell basierend auf synthetischen Patientendaten soll helfen, den wahrscheinlichen Erkrankungsverlauf aufgrund verschiedener Parameter vorherzusagen und so frühzeitig eine geeignete Therapie einzuleiten. Dies kann die COVID-19 Morbidität und Mortalität potentiell signifikant reduzieren. Außerdem kann es dazu dienen, die Priorität bei Vakzinierungen festzulegen. |
 | Projektlaufzeit (Beginn/Ende) | 04-01-2021 - 15-02-2021 |
 | Forschungsförderer und –Programm bzw. Eigenfinanzierung  | Projekt wird im Rahmen des BIDS erstellt|
 | Projektleiter ICON | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken  |
 | Studienleiter (PI) | Andreas Bucher, Abel Hodelin Hernandez, Oliver Hoelsken |
-| Zuständige Ethikkommission | NA |
-| Relevante Policies | NA |
 | Geplantes Publikationsdatum / Zeitraum der Datenpublikation | Publikation des Konzeptes auf GitHub geplant. Es ist bereits ein noch unpubliziertes Dataverse erstellt worden auf https://dataverse.org/ |
-| Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung) ||
-| Datum der Erstellung/Änderung DMP, Version  | 17-01-2021, Version 1.0 |
+| Datum der Erstellung | 17-01-2021
+| Letzte Änderung DMP |  12-02-2021
+| Version | 1 | 
 
 ## 2. Verantwortlichkeiten (Kontaktdaten)
-| Rolle | Name / Kontaktdaten | Kommentar |
-| ------------- | ------------- | ------- |
-| Forscher  |Abel Hodelin Hernandez (https://orcid.org/0000-0002-4295-9899), Andreas Bucher (https://orcid.org/0000-0001-9194-5955), Oliver Hölsken (https://orcid.org/0000-0001-6086-9275) |    |
-| DIZ, optional  | Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten   | |
+| Name | Rolle | Kontaktdaten | ORCID |
+| ------------- | ------------- | ------- |---|
+| Abel Hodelin-Hernandez | Forscher  | abel.hodelin-hernandez@master-bids.de | https://orcid.org/0000-0002-4295-9899 |
+ | Andreas Bucher | Forscher  | andreas.bucher@master-bids.de | https://orcid.org/0000-0001-9194-5955 |
+| Oliver Hölsken | Forscher | oliver.hoelsken@master-bids.de | https://orcid.org/0000-0001-6086-9275  |
 
 
 ## 3. Datenmanagement
 Die Prozesse des Datenmanagements folgen den **FAIR-Kriterien**: 
-- **Findable**: Die Versionsverwaltung von GitHub unseres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig beschreibt die Dokumentation mittels Wiki die Daten und Metadaten. Das Auffinden solcher Information ist durch das Wiki zusammen mit Quellcode und Schemata unterstützt.
-- **Accessible**: Sowohl Google Drive als auch GitHub nutzen ein https Protokoll somit sind die Daten sicher aufbewahren. 
-- **Interoperable**: Die Plattform dieses Projekts ist Google Colaboratory kurz "Colab".
-- **Re-Usable**: Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert.
+|Kriterium| Beschreibung|
+|----|-----|
+| **Findable** | Die Versionsverwaltung von GitHub unseres Projekts [Prädiktion des Krankheitsverlaufes bei COVID-19](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung) ermöglich die Zuordnung der Daten. Gleichseitig beschreibt die Dokumentation mittels Wiki die Daten und Metadaten. Das Auffinden solcher Information ist durch das Wiki zusammen mit Quellcode und Schemata unterstützt. |
+| **Accessible** | Sowohl Google Drive als auch GitHub nutzen ein https Protokoll somit sind die Daten sicher aufbewahren. 
+| **Interoperable** | Die Plattform dieses Projekts ist Google Colaboratory kurz "Colab" |
+| **Re-Usable**| Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert. |
 
 ### 3.1. Datenerhebung
-|  |  |
+| Inhalt | Beschreibung  |
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea/wiki) |
 |Beschreibung der ETL-Strecke und Erstellung des Data Warehouse| https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation|
 |Beschreibung des Data Warehouse |https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung|
-
 
 
 ### 3.2. Datenspeicherung- und Datenzugriff
@@ -49,13 +49,13 @@ Die Prozesse des Datenmanagements folgen den **FAIR-Kriterien**:
   - Oliver Hoelsken
   - Andreas Bucher
 
-### 3.3. Um die FAIR-Kriterien zu erhalten sind die Daten und Dokumentation des Projekts im GitHub-Repositorium organisiert. 
-  - Rohen Daten (Google Drive): alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengangs
+### 3.3. Um die FAIR-Kriterien einzuhalten sind die Daten und Dokumentation des Projekts im GitHub-Repositorium organisiert. 
+  - Rohdaten (Google Drive): alle Studierende des Masterstudiengangs _Biomedizinische Informatik und Data Science (M.Sc.)_ mit eine Google Konto des Studiengangs
   - Verarbeitete Daten und Quellcode (Google Drive): Forscher des Projekts 
      - Abel Hodelin Hernandez
      - Oliver Hoelsken
      - Andreas Bucher
-  - Metadaten und Dokumentation (GitHub): Alle mit Internetzugang, da das ist ein Public Repositorium.
+  - Metadaten und Dokumentation (GitHub): Alle mit Internetzugang (Public Repositorium).
   
 Um dieses Analysis durchzuführen benötigt man eine Google Konto und die weitere [System Umgebung](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/System-Umgebung)
 
@@ -68,7 +68,6 @@ Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript
   - ETL Strecke: 
     - [Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation)
     - [Implementierung / Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb)
-
   - Data Warehouse: 
      - [Dokumentation](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung)
   - Daten Analyse
