@@ -1,4 +1,4 @@
-# Outline Prädiktionsmodell COVID-19
+## Outline Prädiktionsmodell COVID-19
 
 Studienarme: 
 * SARS-CoV-2 positiven Patienten in Datensätzen suchen
