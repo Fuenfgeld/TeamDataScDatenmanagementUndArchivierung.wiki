@@ -32,11 +32,20 @@ Die Prozesse des Datenmanagements folgen den **FAIR-Kriterien**:
 | **Re-Usable**| Das Skript für Erstellung und Initialisierung der Data Warehouse und das Skript für die Datenanalysen wurden in derselben Umgebung realisiert. |
 
 ### 3.1. Datenerhebung
+
 | Inhalt | Beschreibung  |
 | ----- | --- |
 | Beschreibung der zu erhebenden Forschungsdaten | Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen. Diese wurden mittels Synthea erstellt (https://github.com/synthetichealth/synthea/wiki) |
 |Beschreibung der ETL-Strecke und Erstellung des Data Warehouse| https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/ETL-Dokumentation|
 |Beschreibung des Data Warehouse |https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Data-Warehouse-Beschreibung|
+
+Charakteristika des ursprünglichen Datensatzes
+
+|Patienten|Menge|
+|-|-|
+| Patienten in der Studie | 1185|   
+| Getestet auf COVID-19 | 995|      
+| Positiver Test auf COVID-19 | 951|
 
 
 ### 3.2. Datenspeicherung- und Datenzugriff
