@@ -17,7 +17,7 @@
 ## 2. Verantwortlichkeiten (Kontaktdaten)
 | Name | Rolle | Kontaktdaten | ORCID |
 | ------------- | ------------- | ------- |---|
-| Abel Hodelin-Hernandez | Forscher  | abel.hodelin-hernandez@master-bids.de | https://orcid.org/0000-0002-4295-9899 |
+| Abel Hodelin Hernandez | Forscher  | abel.hodelin-hernandez@master-bids.de | https://orcid.org/0000-0002-4295-9899 |
  | Andreas Bucher | Forscher  | andreas.bucher@master-bids.de | https://orcid.org/0000-0001-9194-5955 |
 | Oliver Hölsken | Forscher | oliver.hoelsken@master-bids.de | https://orcid.org/0000-0001-6086-9275  |
 
