@@ -101,7 +101,7 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 Die Metadaten wurden für die Datenbank nach Dublin Core Initiative formatiert
 http://dublincore.org/
 
-<dc:title>cov_alle.db</dc:title>
+`<dc:title>cov_alle.db</dc:title>
 <dc:creator>Team Data Sc</dc:creator>
 <dc:subject>Synthetic Patient Population Simulator</dc:subject>
 <dc:description>Database for the Team Data Sc in the Biomedical Informatics and Data Science (M.Sc.) online master program.</dc:description>
@@ -110,7 +110,8 @@ http://dublincore.org/
 <dc:type>Database</dc:type>
 <dc:format>.db</dc:format>
 <dc:source>Synthetic Dataset</dc:source>
-<dc:rights>MIT License</dc:rights>
+<dc:rights>MIT License</dc:rights>`
+
 
 
 ### 3.5. Data Sharing 
