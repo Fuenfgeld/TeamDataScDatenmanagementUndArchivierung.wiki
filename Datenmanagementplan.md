@@ -98,6 +98,21 @@ GitHub Repositorium "[PREDICT-COVID19](https://github.com/Fuenfgeld/TeamDataScDa
 | Harvard Dataverse | Archivierung und Metadaten | PREDICT COVID19 | | 11.02.2021 || [[6]](https://dataverse.harvard.edu/dataverse/PRECOV)
 | Harvard Dataverse | Dataset (DRAFT), unpublished  | cov_alle.db (doi:10.7910/DVN/ZHM8AQ) | .db | 11.02.2021 | | [[7]](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZHM8AQ&version=DRAFT) 
 
+Die Metadaten wurden für die Datenbank nach Dublin Core Initiative formatiert
+http://dublincore.org/
+
+<dc:title>cov_alle.db</dc:title>
+<dc:creator>Team Data Sc</dc:creator>
+<dc:subject>Synthetic Patient Population Simulator</dc:subject>
+<dc:description>Database for the Team Data Sc in the Biomedical Informatics and Data Science (M.Sc.) online master program.</dc:description>
+<dc:publisher>Team Data Sc</dc:publisher>
+<dc:date>12.02.2021</dc:date>
+<dc:type>Database</dc:type>
+<dc:format>.db</dc:format>
+<dc:source>Synthetic Dataset</dc:source>
+<dc:rights>MIT License</dc:rights>
+
+
 ### 3.5. Data Sharing 
 Ist nicht vorgesehen. 
 
