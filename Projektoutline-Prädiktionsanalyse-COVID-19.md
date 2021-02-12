@@ -1,8 +1,8 @@
-# Outline Predictionsmodell COVID-19
+# Outline Prädiktionsmodell COVID-19
 
 Studienarme: 
-Covid-19 positiven Patientien suchen als Studiengruppe 
-Covid-19 Test mit negativem Ergebnis als Referenz 
+* SARS-CoV-2 positiven Patienten in Datensätzen suchen
+* Einteilung in "schweren" vs. "milden" Verlauf und anschließender Vergleich
 
 ### Primary Outcome: 
 Notwendigkeit einer Intubation
@@ -11,7 +11,7 @@ Notwendigkeit einer Intubation
 Death 
 
 ### Selektionsparameter
-Covid-19 positiven Patientien suchen als Studiengruppe (SARS-RNA detected)
+Covid-19 positiven Patienten suchen als Studiengruppe (SARS-RNA detected)
 Covid-19 Test mit negativem Ergebnis als Referenz (SARS-RNA not detected)
 (jeweils aus Observation Tabelle)
 
@@ -29,15 +29,14 @@ Verlauf der Krankheit (schwer / mild)
 
 ### Studienparameter Laborwerte: 
 Attribute mit Laborparametern aus den Allergiepatienten zur Referenz wo vorhanden.
-- Lymphocyte / Neutrophile ratio und Outcome/Erkrankungsschwere
+- Neutrophilen/Lymphozyten Verhältnis und Outcome/Erkrankungsschwere
 - SOFA Scores (Intensivmedizin)
-- Aminotransferase, O2-Sättigung
+- Sauerstoffsättigung
 
-### Studienparameter Population:
+### Studienparameter Vorerkrankungen:
 Vergleich Vorerkrankungen (aus Conditions) 
-- Anzahl der Vorerkrankungen pro Gruppe
 
-Vergleich demographische Daten (aus Patients)
+### Vergleich demographische Daten (aus Patients)
 - Age
 - Ethnicity
 - Stadt
