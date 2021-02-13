@@ -51,16 +51,15 @@ Name, Geburtsdatum, Adresse, Rufnummer, Rechnungsdaten, Gesundheitsdaten, ethnis
 - LAT
 - LON
 
-Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?
+#### Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten
 
 Für unseren Projekt wurde ein Pseudonymisierungsverfahren durchgeführt bei dem nicht relevante Information für die Auswertung herausgenommen wurde (	`SSN, DRIVERS, PASSPORT, PREFIX, FIRST, LAST, SUFFIX, MAIDEN, BIRTHPLACE, ADDRESS, STATE` und `COUNTY`), Datums (`BIRTHDATE` und `DEATHDATE`) auf Jahr vergröbert und `Id` in `md5-Hash` umgewandelt.
 
-Wer hat Zugriffe?
+#### Zugriff
 
 Der Zugriff kann auf die Datenbank selbst kann auf Anwenderebene und auf Dokumentenebene individuell beschränkt werden. Frei zugänglich sind alle über dieses Repository geteilten Auswertungen und Datenbankauszüge, inklusive graphischer Darstellungen. 
 
-Nur die Mitglieder dieses Projekts haben Zugriff auf die originalen Daten. Diese Zugriff wird für die Verwendung des Skriptes: 
-und das Skript [COVID19_Allergy_ETL.ipynb (https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) 
+Nur die Mitglieder dieses Projekts haben Zugriff auf die originalen Daten. Diese Zugriff wird für die Verwendung der Skripts  [COVID19_Allergy_ETL.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/COVID19_Allergy_ETL.ipynb) und [PREDICT_COVID_19_EDA.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 benötigt.
 
 ### Risiken 
@@ -81,5 +80,4 @@ Im Falle des Einsatzes echter personenbezogener Daten wäre dieses **hoch**.
 
 ### Schutzmaßnahmen 
 
-Welche Schutzmaßnahmen werden ergriffen um die Risiken zu neutralisieren?
 Aktuell ist das Teilen der Inhalte gewünscht, sodass die Plattformen und die Collaborationswege exemplarische demonstriert werden. Die Schutzmaßnahmen könnten durch eine Pseudonymisierung der Datenbank, Einschränken des Verarbeitungszweckes, organisatorische Maßnahmen und individuelle Zugriffskontrolle verbessert werden. 
