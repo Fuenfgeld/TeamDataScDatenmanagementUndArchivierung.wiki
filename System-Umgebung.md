@@ -25,23 +25,6 @@
 | hashlib |3.9|
 | google|2.0.3|
 
-### Values der Checksum der ursprünglichen Data Set
-**COVID-19**
-|Datei|Sum|
-|-|-|
-|patient.csv|5546755912481062969|
-|observation.csv|6828304207460361826|
-|condition.csv|8579072675289514469|
-|procedure.csv|6236636528620667348|
-
-**Allergy**
-|Datei|Sum|
-|-|-|
-|patient.csv|-7991106203008684058|
-|observation.csv|604369861310068017|
-|condition.csv|8446863690955095255|
-|procedure.csv|-7480254982461391402|
-
 ## [PREDICT_COVID_19_EDA.ipynb](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT_COVID_19_EDA.ipynb)
 
 |Bibliothek|Version|
