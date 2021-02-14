@@ -1,6 +1,6 @@
 # Tabellen und Views in Data Warehouse
 
-Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Datenmodell. Diese bestehet aus Dimensionstabellen, Faktentabellen und Views.
+Um diesen Projekt durchzuführen wird ein Data Warehouse mit Sternschema als Datenmodell erstellt. Dieses bestehet aus Dimensionstabellen, Faktentabellen und Views.
  
 ## Dimension Tabellen
 
@@ -11,10 +11,7 @@ Die Dimensionstabellen speichern die „beschreibenden“ Daten oder Metadaten w
 | :key: | Id | VARCHAR | `true` | Primary Key. `md5-hash` |
 | | BIRTHYEAR | INTEGER | `false` | Geburtsjahr. |
 | | DEATHYEAR | INTEGER | `false` | Todesjahr. |
-| | LAT | NUMERIC | `false` | Breite der Adresse. |
-| | LON | NUMERIC | `false` | Längengrad der Adresse. |
-| | Healthcare_Expenses | NUMERIC|`false` | Wieviel bezahlt den Patient. |
-| | Healthcare_Coverage |NUMERIC |`false` | Wieviel bezahlt die Krankenkasse. |
+| | AGE |INTEGER |`false` | Alter der Patienten. |
 
 ### dimCity
 | | Spalten Name | Data Type | Required? | Beschreibung |
