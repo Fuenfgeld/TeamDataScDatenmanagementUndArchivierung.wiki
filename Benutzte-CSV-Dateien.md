@@ -11,6 +11,23 @@ Für die Umsetzung dieses Projekts benötigt das Skript [COVID19_Allergy_ETL.ipy
 | [`patients.csv`](#patients) | Demographische Daten der COVID-19/Allergy Patienten. |
 | [`procedures.csv`](#procedures) | Prozeduren und Operationen Daten der COVID-19/Allergy Patienten. |
 
+## Checksum der ursprünglichen Data Sets
+### COVID-19
+|Datei|Sum|
+|-|-|
+|patient.csv|5546755912481062969|
+|observation.csv|6828304207460361826|
+|condition.csv|8579072675289514469|
+|procedure.csv|6236636528620667348|
+
+### Allergy
+|Datei|Sum|
+|-|-|
+|patient.csv|-7991106203008684058|
+|observation.csv|604369861310068017|
+|condition.csv|8446863690955095255|
+|procedure.csv|-7480254982461391402|
+
 # Beschreibung der CSV-Dateien.
 
 ## Conditions
