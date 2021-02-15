@@ -1,6 +1,6 @@
 **[Home](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki)**
 
-**[Projektoutline](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Projektoutline-Pr%C3%A4diktionsanalyse-COVID-19)**
+**[Projektoutline](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Projektoutline-%22PREDICT-COVID-19%22)**
 
 **[CSV Dateien](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/wiki/Benutzte-CSV-Dateien)**
 
