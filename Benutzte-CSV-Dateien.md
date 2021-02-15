@@ -7,7 +7,7 @@ Für die Umsetzung dieses Projekts benötigt das Skript [COVID19_Allergy_ETL.ipy
 | Datei| Beschreibung |
 |------|-------------|
 | [`conditions.csv`](#conditions) | Patient Status oder Diagnose der COVID-19/Allergy Patienten. |
-| [`observations.csv`](#observations) | Analyse mit vital Parameter und Labor Ergebnisse der COVID-19/Allergy Patienten. |
+| [`observations.csv`](#observations) | Analyse mit Vital-Parametern und Laborergebnissen der COVID-19/Allergy Patienten. |
 | [`patients.csv`](#patients) | Demographische Daten der COVID-19/Allergy Patienten. |
 | [`procedures.csv`](#procedures) | Prozeduren und Operationen Daten der COVID-19/Allergy Patienten. |
 
