@@ -8,7 +8,7 @@
 Notwendigkeit einer Intubation
 
 ### Secondary Outcome: 
-Death 
+Tod
 
 ### Selektionsparameter
 COVID-19 Patienten suchen als Studiengruppe (SARS-RNA detected)
