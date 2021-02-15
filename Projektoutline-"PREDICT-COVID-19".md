@@ -1,3 +1,5 @@
+![Projektouline](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/PREDICT-COVID-19_Projekt%20outline.png)
+
 ## PREDICT COVID-19 
 Es handelt sich um eine Analyse synthetischer Patientendaten mit einer nachgewiesenen COVID-19 Infektion. Es werden komplexe Datamanagement-Tools angewendet, um ein Data-Warehouse ausgehend von ungeordneten csv. Dateien zu erstellen und anschließend für die Datenanalyse zu nutzen.
 
