@@ -1,8 +1,8 @@
 ## Outline Prädiktionsmodell COVID-19
 
-Studienarme: 
+### Studienarme: 
 * SARS-CoV-2 positiven Patienten in Datensätzen suchen
-* Einteilung in "schweren" vs. "milden" Verlauf und anschließender Vergleich
+* Einteilung in "schweren" vs. "milden" Verlauf und anschließender Vergleich (Risikofaktoranalyse)
 
 ### Primary Outcome: 
 Notwendigkeit einer Intubation
@@ -11,8 +11,8 @@ Notwendigkeit einer Intubation
 Death 
 
 ### Selektionsparameter
-Covid-19 positiven Patienten suchen als Studiengruppe (SARS-RNA detected)
-Covid-19 Test mit negativem Ergebnis als Referenz (SARS-RNA not detected)
+COVID-19 Patienten suchen als Studiengruppe (SARS-RNA detected)
+Krankenhaus-Patienten mit negativem Ergebnis als Referenz (SARS-RNA not detected) aus den csv. files _Allergy_ und _COVID-19_
 (jeweils aus Observation Tabelle)
 
 Verlauf der Krankheit (schwer / mild)
@@ -21,11 +21,6 @@ Verlauf der Krankheit (schwer / mild)
 
 - Milder Verlauf der Krankheit
   - Nicht intubierte Patienten 
-
-### Vorgehen:
-- Observations aus den anderen Studien zusammenführen 
-  - Reference: Allergy (135 Patienten)
-  - Studiengruppe: Covid-19 (1050 Patienten)
 
 ### Studienparameter Laborwerte: 
 Attribute mit Laborparametern aus den Allergiepatienten zur Referenz wo vorhanden.
@@ -41,7 +36,8 @@ Vergleich Vorerkrankungen (aus Conditions)
 - Ethnicity
 - Stadt
 
-
+Abbildung
+![Projektouline](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Projektoutline.png)
 
 
 
