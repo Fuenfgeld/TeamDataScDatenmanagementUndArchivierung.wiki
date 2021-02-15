@@ -1,14 +1,12 @@
-## Outline Prädiktionsmodell COVID-19
+## PREDICT COVID-19 
+Es handelt sich um eine Analyse synthetischer Patientendaten mit einer nachgewiesenen COVID-19 Infektion. Es werden komplexe Datamanagement-Tools angewendet, um ein Data-Warehouse ausgehend von ungeordneten csv. Dateien zu erstellen und anschließend für die Datenanalyse zu nutzen.
 
 ### Studienarme: 
 * SARS-CoV-2 positiven Patienten in Datensätzen suchen
 * Einteilung in "schweren" vs. "milden" Verlauf und anschließender Vergleich (Risikofaktoranalyse)
 
 ### Primary Outcome: 
-Notwendigkeit einer Intubation
-
-### Secondary Outcome: 
-Tod
+Risikofaktoranalyse
 
 ### Selektionsparameter
 COVID-19 Patienten suchen als Studiengruppe (SARS-RNA detected)
