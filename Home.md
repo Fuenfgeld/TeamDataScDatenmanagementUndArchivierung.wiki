@@ -14,6 +14,11 @@ In den sechs Kurswochen dieses Moduls wurden Grundlagen zu Pandas, Google Colabo
 
 Wir hoffen, dass Sie Ihnen als Leser dieser Sammlung an Inhalten einen Mehrwert durch unsere Zusammenstellung dieses beispielhaften, collaborativen Auswertungsworkflows bieten. 
 
+### Video
+[![Watch the video](https://img.youtube.com/vi/HJNy5W0zl7s/maxresdefault.jpg)](https://youtu.be/HJNy5W0zl7s)
+https://youtu.be/HJNy5W0zl7s
+
+
 ![Logo](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Header_Bild_für_Steckbrief__3_.jpg)
 ![Logo](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/Logo_Graduate_School_Rhein-Neckar.jpg)
 ![Logo](https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung/blob/main/csm_Logo_MIRACUM_Konsortium_edf1342446.jpg)
